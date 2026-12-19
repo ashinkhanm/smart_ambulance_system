@@ -1,0 +1,397 @@
+/* ==========================================================================
+   Smart Ambulance Alert System - Reusable UI Components
+   ========================================================================== */
+
+/* --- Top Navigation Bar --- */
+.navbar {
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+  border-bottom: 3px solid var(--color-red-600);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: var(--shadow-md);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--navbar-height);
+  gap: var(--space-4);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-red-600);
+  color: var(--color-white);
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.brand-subtitle {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--color-slate-400);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid var(--color-navy-700);
+  color: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+}
+
+.nav-links {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  padding-bottom: var(--space-4);
+  gap: var(--space-2);
+}
+
+.nav-links.is-open {
+  display: flex;
+}
+
+.nav-link {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-slate-300);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.nav-link:hover {
+  background-color: var(--color-navy-800);
+  color: var(--color-white);
+}
+
+.nav-link.is-active {
+  background-color: var(--color-red-600);
+  color: var(--color-white);
+}
+
+@media (min-width: 768px) {
+  .nav-toggle {
+    display: none;
+  }
+
+  .navbar-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: var(--navbar-height);
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    padding-bottom: 0;
+    align-items: center;
+    gap: var(--space-2);
+  }
+}
+
+/* --- Cards --- */
+.card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.card-header {
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-slate-200);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+}
+
+.card-body {
+  padding: var(--space-5);
+}
+
+.card-navy {
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+  border-color: var(--color-navy-800);
+}
+
+.card-navy .card-header {
+  border-bottom-color: var(--color-navy-800);
+}
+
+.card-navy .card-title {
+  color: var(--color-white);
+}
+
+/* --- Buttons --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 0.625rem 1.125rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.925rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-align: center;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--color-navy-800);
+}
+
+.btn-danger {
+  background-color: var(--color-red-600);
+  color: var(--color-white);
+  box-shadow: var(--shadow-red);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: var(--color-red-700);
+}
+
+.btn-outline {
+  background-color: var(--color-white);
+  color: var(--color-navy-900);
+  border-color: var(--color-slate-300);
+}
+
+.btn-outline:hover:not(:disabled) {
+  background-color: var(--color-slate-50);
+  border-color: var(--color-navy-700);
+}
+
+.btn-outline-light {
+  background-color: transparent;
+  color: var(--color-white);
+  border-color: var(--color-navy-600);
+}
+
+.btn-outline-light:hover:not(:disabled) {
+  background-color: var(--color-navy-800);
+}
+
+.btn-lg {
+  padding: 0.875rem 1.5rem;
+  font-size: 1rem;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* --- Status Badges --- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.badge-emergency {
+  background-color: var(--color-red-100);
+  color: var(--color-red-700);
+}
+
+.badge-standby {
+  background-color: var(--color-slate-200);
+  color: var(--color-slate-700);
+}
+
+.badge-active {
+  background-color: var(--color-success-100);
+  color: var(--color-success-600);
+}
+
+.badge-demo {
+  background-color: var(--color-warning-100);
+  color: var(--color-warning-600);
+  border: 1px solid #fcd34d;
+}
+
+.badge-info {
+  background-color: var(--color-info-100);
+  color: var(--color-info-600);
+}
+
+/* --- Alerts & Banners --- */
+.alert {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border-left: 4px solid transparent;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: 0.925rem;
+}
+
+.alert-info {
+  background-color: var(--color-info-100);
+  border-left-color: var(--color-info-600);
+  color: var(--color-navy-900);
+}
+
+.alert-warning {
+  background-color: var(--color-warning-100);
+  border-left-color: var(--color-warning-600);
+  color: var(--color-navy-900);
+}
+
+.alert-emergency {
+  background-color: var(--color-red-600);
+  border-left-color: var(--color-navy-900);
+  color: var(--color-white);
+  box-shadow: var(--shadow-red);
+}
+
+/* --- Forms --- */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.form-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-navy-800);
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  border: 1px solid var(--color-slate-300);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+  color: var(--color-navy-900);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-red-600);
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15);
+}
+
+/* --- Responsive Data Table --- */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.data-table th {
+  background-color: var(--color-slate-50);
+  color: var(--color-navy-700);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 2px solid var(--color-slate-200);
+  white-space: nowrap;
+}
+
+.data-table td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-slate-200);
+  vertical-align: middle;
+}
+
+.data-table tbody tr:hover {
+  background-color: var(--color-slate-50);
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: var(--color-navy-950);
+  color: var(--color-slate-400);
+  padding-block: var(--space-5);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--color-navy-800);
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Ambulance Alert System</title>
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/dashboards.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-wrap">
+        <div class="navbar-inner">
+          <a href="index.html" class="brand">
+            <span class="brand-icon" aria-hidden="true">+</span>
+            <span>
+              Smart Ambulance Alert
+              <span class="brand-subtitle">Emergency Response Portal</span>
+            </span>
+          </a>
+          <button
+            type="button"
+            id="navToggle"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="navLinks"
+            aria-label="Toggle navigation"
+          >
+            Menu
+          </button>
+        </div>
+
+        <nav id="navLinks" class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="nav-link is-active">Home</a>
+          <a href="ambulance.html" class="nav-link">Ambulance</a>
+          <a href="driver.html" class="nav-link">Public Driver</a>
+          <a href="admin.html" class="nav-link">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="container">
+        <section class="hero-banner">
+          <span class="badge badge-emergency">Frontend Prototype • Phase 1</span>
+          <h1 style="margin-top: 0.75rem;">Smart Ambulance Alert System</h1>
+          <p>
+            A responsive emergency-response web application built to clear traffic
+            corridors by alerting nearby public drivers in real time when an
+            ambulance is on an active emergency run.
+          </p>
+          <div class="toolbar-actions">
+            <a href="ambulance.html" class="btn btn-danger">Open Ambulance Dashboard</a>
+            <a href="driver.html" class="btn btn-outline-light">Open Driver Dashboard</a>
+            <a href="admin.html" class="btn btn-outline-light">Open Admin Dashboard</a>
+          </div>
+        </section>
+
+        <section aria-labelledby="portalsHeading">
+          <div class="page-header">
+            <div>
+              <h2 id="portalsHeading" class="page-title">System Interfaces</h2>
+              <p class="page-subtitle">
+                Select a role-based dashboard below. Firebase Authentication and
+                Realtime Database hooks are prepared for Phase 2 integration.
+              </p>
+            </div>
+            <span class="badge badge-info">Leaflet.js + OpenStreetMap Ready</span>
+          </div>
+
+          <div class="portal-grid">
+            <!-- Ambulance Card -->
+            <article class="card portal-card">
+              <div class="card-body">
+                <div class="portal-icon portal-icon-red" aria-hidden="true">🚑</div>
+                <h3 class="card-title">Ambulance Dashboard</h3>
+                <p class="text-sm text-muted" style="margin-top: 0.5rem;">
+                  For ambulance operators to authenticate, trigger emergency mode,
+                  and broadcast live device GPS coordinates.
+                </p>
+                <ul class="portal-features">
+                  <li>Ambulance operator login UI</li>
+                  <li>Start &amp; Stop Emergency controls</li>
+                  <li>Real browser GPS location display</li>
+                  <li>Continuous location watch updates</li>
+                </ul>
+              </div>
+              <div class="card-header" style="border-top: 1px solid var(--color-slate-200); border-bottom: 0;">
+                <a href="ambulance.html" class="btn btn-danger btn-block">
+                  Launch Ambulance View
+                </a>
+              </div>
+            </article>
+
+            <!-- Public Driver Card -->
+            <article class="card portal-card">
+              <div class="card-body">
+                <div class="portal-icon portal-icon-navy" aria-hidden="true">🚗</div>
+                <h3 class="card-title">Public Driver Dashboard</h3>
+                <p class="text-sm text-muted" style="margin-top: 0.5rem;">
+                  For motorists to view approaching ambulances on an OpenStreetMap
+                  view and receive clear give-way alerts.
+                </p>
+                <ul class="portal-features">
+                  <li>Driver login UI</li>
+                  <li>Leaflet.js + OpenStreetMap view</li>
+                  <li>Live distance calculation</li>
+                  <li>Nearby alert &amp; give-way instructions</li>
+                </ul>
+              </div>
+              <div class="card-header" style="border-top: 1px solid var(--color-slate-200); border-bottom: 0;">
+                <a href="driver.html" class="btn btn-primary btn-block">
+                  Launch Driver View
+                </a>
+              </div>
+            </article>
+
+            <!-- Admin Card -->
+            <article class="card portal-card">
+              <div class="card-body">
+                <div class="portal-icon portal-icon-navy" aria-hidden="true">🛡️</div>
+                <h3 class="card-title">Admin Dashboard</h3>
+                <p class="text-sm text-muted" style="margin-top: 0.5rem;">
+                  Centralized command view for monitoring active emergency
+                  statuses, unit coordinates, and trip logs.
+                </p>
+                <ul class="portal-features">
+                  <li>Active emergency status overview</li>
+                  <li>Interactive OpenStreetMap monitor</li>
+                  <li>Emergency trip information table</li>
+                  <li>Clearly labelled demonstration records</li>
+                </ul>
+              </div>
+              <div class="card-header" style="border-top: 1px solid var(--color-slate-200); border-bottom: 0;">
+                <a href="admin.html" class="btn btn-outline btn-block">
+                  Launch Admin View
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>Smart Ambulance Alert System • College Mini Project</span>
+        <span>Frontend Structure (Firebase Integration Pending)</span>
+      </div>
+    </footer>
+
+    <script type="module">
+      import { initNavbarToggle } from "./js/utils/ui.js";
+      document.addEventListener("DOMContentLoaded", initNavbarToggle);
+    </script>
+  </body>
+</html>

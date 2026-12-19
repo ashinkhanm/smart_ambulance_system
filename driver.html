@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Public Driver Dashboard • Smart Ambulance Alert System</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/dashboards.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-wrap">
+        <div class="navbar-inner">
+          <a href="index.html" class="brand">
+            <span class="brand-icon" aria-hidden="true">+</span>
+            <span>
+              Smart Ambulance Alert
+              <span class="brand-subtitle">Public Driver Interface</span>
+            </span>
+          </a>
+          <button
+            type="button"
+            id="navToggle"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="navLinks"
+            aria-label="Toggle navigation"
+          >
+            Menu
+          </button>
+        </div>
+
+        <nav id="navLinks" class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="ambulance.html" class="nav-link">Ambulance</a>
+          <a href="driver.html" class="nav-link is-active">Public Driver</a>
+          <a href="admin.html" class="nav-link">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="container">
+        <!-- Driver Login Interface (Frontend UI Only) -->
+        <section id="authSection" class="auth-wrapper">
+          <div class="card">
+            <div class="auth-header-accent">
+              <span class="badge badge-info">Public Motorist</span>
+              <h1 style="font-size: 1.35rem; margin-top: 0.5rem;">Driver Login</h1>
+              <p class="text-sm" style="color: var(--color-slate-300); margin-top: 0.25rem;">
+                Sign in to receive nearby ambulance alerts and give-way guidance.
+              </p>
+            </div>
+            <div class="card-body">
+              <form id="loginForm">
+                <div class="form-group">
+                  <label class="form-label" for="driverEmail">Driver Email</label>
+                  <input
+                    id="driverEmail"
+                    type="email"
+                    class="form-input"
+                    placeholder="driver@example.com"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="driverPassword">Password</label>
+                  <input
+                    id="driverPassword"
+                    type="password"
+                    class="form-input"
+                    placeholder="••••••••"
+                    required
+                  />
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg btn-block">
+                  Sign In to Driver Dashboard
+                </button>
+              </form>
+              <div class="auth-note">
+                <strong>UI Preview:</strong> Firebase Authentication will be
+                connected here in the next phase. Any valid email format opens the
+                dashboard UI.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Public Driver Dashboard -->
+        <section id="dashboardSection" class="hidden">
+          <div class="page-header">
+            <div>
+              <h1 class="page-title">Public Driver Alert Dashboard</h1>
+              <p class="page-subtitle">
+                Signed in as <strong id="loggedInEmail">—</strong> • Proximity
+                monitoring &amp; give-way assistant
+              </p>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" id="locateDriverBtn" class="btn btn-primary">
+                Find My Location
+              </button>
+              <button type="button" id="logoutBtn" class="btn btn-outline">
+                Sign Out
+              </button>
+            </div>
+          </div>
+
+          <!-- Nearby Emergency Alert Banner -->
+          <div
+            id="nearbyAlertBanner"
+            class="nearby-alert-banner hidden"
+            role="alert"
+            aria-live="assertive"
+          >
+            <div>
+              <span class="badge" style="background: #ffffff; color: #b91c1c;">
+                <span class="badge-dot blink-siren"></span> Ambulance Alert
+              </span>
+              <h2 style="font-size: 1.25rem; margin-top: 0.4rem;">
+                Ambulance approaching nearby.
+              </h2>
+              <p id="nearbyDistanceMessage" class="font-bold" style="margin-top: 0.25rem;">
+                Ambulance is approaching your area.
+              </p>
+              <p class="text-sm" style="opacity: 0.92; margin-top: 0.2rem;">
+                Please give way when safe.
+              </p>
+            </div>
+            <a href="#giveWayPanel" class="btn btn-outline-light">
+              View Give-Way Steps
+            </a>
+          </div>
+
+          <div id="driverFeedback" class="alert alert-info hidden" style="margin-bottom: 1.5rem;">
+            <span id="driverFeedbackText"></span>
+          </div>
+
+          <!-- Simple Location & Status KPIs (No Raw Coordinates) -->
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-label">Distance Away</div>
+              <div id="ambulanceDistance" class="kpi-value kpi-value-red">—</div>
+              <div id="driverStatusText" class="text-xs text-muted" style="margin-top: 0.25rem;">
+                Waiting for active ambulance
+              </div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Ambulance Location</div>
+              <div id="ambulanceLocationText" class="text-sm font-semibold" style="margin-top: 0.25rem;">
+                No active ambulance right now
+              </div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Destination Hospital</div>
+              <div id="driverDestinationHospital" class="text-sm font-semibold" style="margin-top: 0.25rem;">
+                Not selected
+              </div>
+              <div id="driverRouteEta" class="text-xs text-muted" style="margin-top: 0.25rem;"></div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Your Location</div>
+              <div id="driverLocationText" class="text-sm font-semibold" style="margin-top: 0.25rem;">
+                Click "Find My Location"
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-grid dashboard-grid-2col">
+            <!-- Give-Way Instructions -->
+            <aside id="giveWayPanel" class="card card-navy">
+              <div class="card-header">
+                <h2 class="card-title">Give-Way Instructions</h2>
+                <span class="badge badge-emergency">Safety Protocol</span>
+              </div>
+              <div class="card-body">
+                <ol class="give-way-list" style="color: var(--color-navy-900);">
+                  <li class="give-way-item">
+                    <span class="give-way-step">1</span>
+                    <div>
+                      <strong>Stay Calm &amp; Check Mirrors</strong>
+                      <p class="text-xs text-muted">
+                        Identify which direction the ambulance is approaching from
+                        using the map and sirens.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="give-way-item">
+                    <span class="give-way-step">2</span>
+                    <div>
+                      <strong>Signal &amp; Pull Over Safely</strong>
+                      <p class="text-xs text-muted">
+                        Use your indicator and move smoothly toward the left/curb
+                        side to create a clear emergency corridor.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="give-way-item">
+                    <span class="give-way-step">3</span>
+                    <div>
+                      <strong>Keep Intersections Clear</strong>
+                      <p class="text-xs text-muted">
+                        Do not enter a junction or stop directly in front of a
+                        crosswalk while an ambulance is approaching.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="give-way-item">
+                    <span class="give-way-step">4</span>
+                    <div>
+                      <strong>Wait Before Resuming</strong>
+                      <p class="text-xs text-muted">
+                        Check that no second emergency vehicle is following before
+                        merging back into traffic.
+                      </p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+            </aside>
+
+            <!-- Map -->
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Live Route Map (Kozhikode)</h2>
+                <div class="toolbar-actions">
+                  <button type="button" id="centerAmbulanceBtn" class="btn btn-outline text-xs" disabled>
+                    Center on Ambulance
+                  </button>
+                  <button type="button" id="fitRouteBtn" class="btn btn-outline text-xs" disabled>
+                    Fit Full Route
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <div id="driverMap" class="map-container"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>Smart Ambulance Alert System • Public Driver Dashboard</span>
+        <span>Frontend Structure (Firebase Integration Pending)</span>
+      </div>
+    </footer>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      crossorigin=""
+    ></script>
+    <script type="module" src="js/pages/driver.js"></script>
+  </body>
+</html>

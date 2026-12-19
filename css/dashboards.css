@@ -1,0 +1,312 @@
+/* ==========================================================================
+   Smart Ambulance Alert System - Dashboard & Page Layouts
+   ========================================================================== */
+
+/* --- Page Header --- */
+.page-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .page-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.page-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-navy-900);
+  letter-spacing: -0.02em;
+}
+
+.page-subtitle {
+  color: var(--color-slate-500);
+  font-size: 0.925rem;
+}
+
+/* --- Landing Hero & Portal Grid --- */
+.hero-banner {
+  background: linear-gradient(135deg, var(--color-navy-950) 0%, var(--color-navy-800) 100%);
+  color: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8) var(--space-6);
+  margin-bottom: var(--space-8);
+  border-left: 6px solid var(--color-red-600);
+  box-shadow: var(--shadow-lg);
+}
+
+.hero-banner h1 {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: var(--space-3);
+}
+
+.hero-banner p {
+  color: var(--color-slate-300);
+  max-width: 68ch;
+  margin-bottom: var(--space-5);
+}
+
+.portal-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .portal-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.portal-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.portal-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.portal-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: var(--space-4);
+}
+
+.portal-icon-red {
+  background-color: var(--color-red-100);
+  color: var(--color-red-600);
+}
+
+.portal-icon-navy {
+  background-color: var(--color-slate-200);
+  color: var(--color-navy-900);
+}
+
+.portal-features {
+  margin-block: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: 0.875rem;
+  color: var(--color-slate-700);
+}
+
+.portal-features li::before {
+  content: "• ";
+  color: var(--color-red-600);
+  font-weight: 700;
+}
+
+/* --- Auth / Login Panel --- */
+.auth-wrapper {
+  max-width: 440px;
+  margin: var(--space-8) auto;
+}
+
+.auth-header-accent {
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+  padding: var(--space-5);
+  border-bottom: 3px solid var(--color-red-600);
+}
+
+.auth-note {
+  margin-top: var(--space-4);
+  padding: var(--space-3);
+  background-color: var(--color-slate-100);
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+  color: var(--color-slate-600);
+}
+
+/* --- Dashboard Grid Layouts --- */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 992px) {
+  .dashboard-grid-2col {
+    grid-template-columns: 400px 1fr;
+    align-items: start;
+  }
+
+  .dashboard-grid-equal {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* --- Stats / KPI Row --- */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.kpi-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-5);
+  box-shadow: var(--shadow-sm);
+}
+
+.kpi-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-slate-500);
+  margin-bottom: var(--space-1);
+}
+
+.kpi-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-navy-900);
+}
+
+.kpi-value-red {
+  color: var(--color-red-600);
+}
+
+/* --- GPS Readout Grid --- */
+.gps-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  margin-block: var(--space-4);
+}
+
+.gps-tile {
+  background-color: var(--color-slate-50);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+}
+
+.gps-tile-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--color-slate-500);
+}
+
+.gps-tile-value {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-navy-900);
+  margin-top: var(--space-1);
+  word-break: break-all;
+}
+
+/* --- Emergency Action Controls --- */
+.emergency-controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+}
+
+@media (min-width: 480px) {
+  .emergency-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* --- Leaflet Map Container --- */
+.map-container {
+  width: 100%;
+  height: 360px;
+  background-color: var(--color-slate-200);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  z-index: 1;
+}
+
+@media (min-width: 768px) {
+  .map-container {
+    height: 440px;
+  }
+}
+
+.map-container-sm {
+  height: 300px;
+}
+
+/* --- Driver Give-Way Instructions --- */
+.give-way-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.give-way-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  background-color: var(--color-slate-50);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--color-red-600);
+}
+
+.give-way-step {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+/* --- Nearby Emergency Alert Box --- */
+.nearby-alert-banner {
+  background: linear-gradient(90deg, var(--color-red-700), var(--color-red-600));
+  color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  margin-bottom: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  box-shadow: var(--shadow-red);
+}
+
+@media (min-width: 768px) {
+  .nearby-alert-banner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}

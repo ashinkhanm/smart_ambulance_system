@@ -1,0 +1,5018 @@
+[
+  {
+    "id": "node_7123823069",
+    "name": "(Holy Cross Hospital Pvt. Ltd)Prashanthi Hospitals",
+    "lat": 11.117237,
+    "lng": 76.121667,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7479082230",
+    "name": "24x7 Govt Primary Health centre Vazhayur",
+    "lat": 11.22321,
+    "lng": 75.901505,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9073098048",
+    "name": "A.C.C.S Sub Sub center",
+    "lat": 11.20359,
+    "lng": 76.011514,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642286",
+    "name": "Aadhivaasi Pachamarunn Chikilsa Kendram",
+    "lat": 11.44984,
+    "lng": 75.756538,
+    "address": "Ulliyeri",
+    "phone": ""
+  },
+  {
+    "id": "node_6965700400",
+    "name": "Ahalia Foundation Eye Hospital, Karimpanapalam",
+    "lat": 11.588603,
+    "lng": 75.591734,
+    "address": "Atlas Building, Near Jyothi Petrol Pump,Karimpanapalam",
+    "phone": ""
+  },
+  {
+    "id": "way_437247197",
+    "name": "Ahalia Foundation Eye Hospital, Manjeri",
+    "lat": 11.120857,
+    "lng": 76.112227,
+    "address": "Palace Complex, Calicut Road,Manjeri",
+    "phone": ""
+  },
+  {
+    "id": "node_7724366189",
+    "name": "Aksaa Eye Hospital",
+    "lat": 11.148068,
+    "lng": 75.963593,
+    "address": "Kondotty",
+    "phone": ""
+  },
+  {
+    "id": "node_8756181217",
+    "name": "Al Abeer Medical College Proposed site",
+    "lat": 11.087107,
+    "lng": 76.081138,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_4551486408",
+    "name": "Al Amal Hospital",
+    "lat": 11.162123,
+    "lng": 76.048654,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7724366116",
+    "name": "Al Rayhan Eye Hospital",
+    "lat": 11.143427,
+    "lng": 75.967046,
+    "address": "Kondotty",
+    "phone": ""
+  },
+  {
+    "id": "node_6957651936",
+    "name": "Al Salama Eye Hospital",
+    "lat": 11.257516,
+    "lng": 75.791078,
+    "address": "Arayidathupalam Junction, Mavoor Road, Mini Bypass Road, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799708412",
+    "name": "ALIV",
+    "lat": 11.471504,
+    "lng": 75.643207,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7724535555",
+    "name": "Alnas Hospital",
+    "lat": 11.246795,
+    "lng": 76.04746,
+    "address": "Therattammal",
+    "phone": ""
+  },
+  {
+    "id": "node_6951075985",
+    "name": "Alphonsa Hospital",
+    "lat": 11.400522,
+    "lng": 76.0341,
+    "address": "Pulllurampara, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464355",
+    "name": "Alphonsa Hospital",
+    "lat": 11.471396,
+    "lng": 75.968562,
+    "address": "Engapuzha, Kedavur",
+    "phone": ""
+  },
+  {
+    "id": "way_801975601",
+    "name": "Amal hospitals and research centre",
+    "lat": 11.50682,
+    "lng": 75.625025,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_746105775",
+    "name": "Amana hospital",
+    "lat": 11.652051,
+    "lng": 75.76011,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_3763514660",
+    "name": "Amana Hospital",
+    "lat": 11.651943,
+    "lng": 75.759923,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963294",
+    "name": "Amrita Kripa Charitable Hospital",
+    "lat": 11.634453,
+    "lng": 76.089459,
+    "address": "Kainatty, Kalpetta",
+    "phone": ""
+  },
+  {
+    "id": "node_10001234234",
+    "name": "Anganvady",
+    "lat": 11.317801,
+    "lng": 76.001029,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_992662648",
+    "name": "ARHA Hospital Allopathy and Homeopathy",
+    "lat": 11.135702,
+    "lng": 75.83063,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9484380723",
+    "name": "Arogya kudumbhakshema upakendram ,Pannikode",
+    "lat": 11.270929,
+    "lng": 76.016127,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10111125567",
+    "name": "Arogya upakendram",
+    "lat": 11.36577,
+    "lng": 76.004404,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9483987368",
+    "name": "Arogya Upakendram, Alungal",
+    "lat": 11.272917,
+    "lng": 75.986253,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7999419714",
+    "name": "Arogyakeralam Wayanad",
+    "lat": 11.635023,
+    "lng": 76.090242,
+    "address": "Kainatty, Kalpetta",
+    "phone": "+91-4936202771"
+  },
+  {
+    "id": "node_7446758267",
+    "name": "Ascent ENT Hospital",
+    "lat": 11.287422,
+    "lng": 75.80095,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7389320360",
+    "name": "Asha hospital",
+    "lat": 11.604606,
+    "lng": 75.58984,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8903270417",
+    "name": "Ashi Hospital Edavannappara",
+    "lat": 11.245506,
+    "lng": 75.977498,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_978822185",
+    "name": "Ashupathry parambu",
+    "lat": 11.158703,
+    "lng": 75.870925,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_3906855191",
+    "name": "Asoka Hospital and Nursing Home",
+    "lat": 11.257625,
+    "lng": 75.780865,
+    "address": "17/8, Bank Road",
+    "phone": ""
+  },
+  {
+    "id": "node_10310101974",
+    "name": "Asoka Hospital And Nursing Home",
+    "lat": 11.257931,
+    "lng": 75.780096,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7724535564",
+    "name": "Aspel Hospital",
+    "lat": 11.231308,
+    "lng": 76.117833,
+    "address": "Othayi Chathalloor Road, Othayi",
+    "phone": ""
+  },
+  {
+    "id": "node_10108739396",
+    "name": "Aspire medical Centre ,Ayancheri town",
+    "lat": 11.626038,
+    "lng": 75.675639,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_3757395456",
+    "name": "Asten Ortho",
+    "lat": 11.230641,
+    "lng": 75.850937,
+    "address": "Pantherankavu",
+    "phone": ""
+  },
+  {
+    "id": "node_10603445162",
+    "name": "Aster MIMS Hospital",
+    "lat": 11.245785,
+    "lng": 75.798011,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_176640500",
+    "name": "Aster MIMS Hospital",
+    "lat": 11.246047,
+    "lng": 75.798044,
+    "address": "Mini Bye Pass Road, Govinda Puram",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642309",
+    "name": "Aswini Hospital",
+    "lat": 11.457977,
+    "lng": 75.680958,
+    "address": "Kollam, Koyilandy",
+    "phone": ""
+  },
+  {
+    "id": "node_7466446615",
+    "name": "Aswini Medical Centre Hospital",
+    "lat": 11.228549,
+    "lng": 75.84347,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_4449707290",
+    "name": "Athalakkal Plaza",
+    "lat": 11.439788,
+    "lng": 75.695309,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642331",
+    "name": "Atholi Co-operative Hospital",
+    "lat": 11.386486,
+    "lng": 75.757005,
+    "address": "Atholi",
+    "phone": ""
+  },
+  {
+    "id": "node_9078455332",
+    "name": "Atholi Paliative Care Center",
+    "lat": 11.395195,
+    "lng": 75.756669,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6956472631",
+    "name": "Avp Ayushman Ayurveda Hospital",
+    "lat": 11.240903,
+    "lng": 75.786102,
+    "address": "Kallai",
+    "phone": ""
+  },
+  {
+    "id": "node_10106414663",
+    "name": "Ayancheri FHC",
+    "lat": 11.646884,
+    "lng": 75.664865,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8663765894",
+    "name": "AYIKKARAPPADI HEALTH SUB CENTRE",
+    "lat": 11.172169,
+    "lng": 75.898103,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464377",
+    "name": "Ayur Malabar Ayurveda Hospital",
+    "lat": 11.248946,
+    "lng": 75.95121,
+    "address": "Vazhakkad",
+    "phone": ""
+  },
+  {
+    "id": "node_7724366186",
+    "name": "Ayur Shafi Hospital",
+    "lat": 11.106102,
+    "lng": 75.891443,
+    "address": "Thenhipalam",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642270",
+    "name": "Ayursparsha Ayurveda",
+    "lat": 11.389214,
+    "lng": 75.760855,
+    "address": "Atholi",
+    "phone": ""
+  },
+  {
+    "id": "node_10264543732",
+    "name": "Ayurveda Dispensary",
+    "lat": 11.297283,
+    "lng": 75.783747,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_999311957",
+    "name": "Ayurveda Hospital Cheruvannur.",
+    "lat": 11.56662,
+    "lng": 75.703544,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_465446025",
+    "name": "Ayurveda Hospital-Mullanpara",
+    "lat": 11.099898,
+    "lng": 76.116331,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10250272499",
+    "name": "Ayurvedic Dispensary",
+    "lat": 11.169392,
+    "lng": 75.805676,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10694395481",
+    "name": "Ayurvedic Dispensary",
+    "lat": 11.331137,
+    "lng": 75.769269,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10703713997",
+    "name": "Ayurvedic Hospital, Chempanoda",
+    "lat": 11.641849,
+    "lng": 75.694231,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963307",
+    "name": "Ayush Ayurveda Hospital, Parakkal",
+    "lat": 11.637419,
+    "lng": 76.101675,
+    "address": "Parakkal",
+    "phone": ""
+  },
+  {
+    "id": "node_10067985295",
+    "name": "AYUSH PRIMARY HEALTH CENTR ( HOMEOPATHY)",
+    "lat": 11.388454,
+    "lng": 75.848399,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_46226625",
+    "name": "Baby Memorial Hospital",
+    "lat": 11.259796,
+    "lng": 75.792285,
+    "address": "I.G.Road, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_7493900947",
+    "name": "Baby Memorial Hospital, Arayidathupalam",
+    "lat": 11.259678,
+    "lng": 75.792019,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_802847658",
+    "name": "Balussery Thaluk Hospital",
+    "lat": 11.445379,
+    "lng": 75.835669,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_2487590900",
+    "name": "BM Hospital",
+    "lat": 11.171347,
+    "lng": 75.919702,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642333",
+    "name": "Brothers Hospital",
+    "lat": 11.560363,
+    "lng": 75.756672,
+    "address": "Perambra",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464312",
+    "name": "Calicut Ayurveda Hospital",
+    "lat": 11.321697,
+    "lng": 75.92192,
+    "address": "Kattangal",
+    "phone": ""
+  },
+  {
+    "id": "node_10720583314",
+    "name": "Calicut District Homeo Hospital, Eranhikkal",
+    "lat": 11.319088,
+    "lng": 75.75894,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7466924935",
+    "name": "Calicut Hospital And Nursing Home",
+    "lat": 11.251071,
+    "lng": 75.78026,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10538691470",
+    "name": "Calicut Hospital And Nursing Home",
+    "lat": 11.241733,
+    "lng": 75.782568,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6951330379",
+    "name": "Ceeyam Hospitals (P) Ltd",
+    "lat": 11.603637,
+    "lng": 75.584241,
+    "address": "V.O. Road, Vatakara",
+    "phone": ""
+  },
+  {
+    "id": "way_1077941054",
+    "name": "CH center",
+    "lat": 11.746561,
+    "lng": 75.526189,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6950407072",
+    "name": "Chavara Hospital, Thamarassery",
+    "lat": 11.423629,
+    "lng": 75.932414,
+    "address": "Near Court, Thamarassery",
+    "phone": ""
+  },
+  {
+    "id": "node_3028236949",
+    "name": "CHC Koorachundu",
+    "lat": 11.537634,
+    "lng": 75.841546,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7500031544",
+    "name": "Chelannur General Hospital (Dr.Sushama)",
+    "lat": 11.358022,
+    "lng": 75.804704,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800972503",
+    "name": "Chelannur Primary Health Centre",
+    "lat": 11.363864,
+    "lng": 75.823974,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8011983293",
+    "name": "Chennalode public health Center",
+    "lat": 11.658072,
+    "lng": 75.998244,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8011947653",
+    "name": "Chennalode Veterinary hospital",
+    "lat": 11.655004,
+    "lng": 75.999821,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8419799417",
+    "name": "CHERUKAV AYURVEDA DISPENSARY",
+    "lat": 11.172134,
+    "lng": 75.898169,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8663858330",
+    "name": "CHERUKAV HOMEO DISPENSARY",
+    "lat": 11.172912,
+    "lng": 75.917915,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_999227901",
+    "name": "Cheruvannur Government Homoeo Dispensary",
+    "lat": 11.565191,
+    "lng": 75.706468,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464327",
+    "name": "Chest Hospital",
+    "lat": 11.25519,
+    "lng": 75.784093,
+    "address": "Tazhekkod",
+    "phone": ""
+  },
+  {
+    "id": "node_10108712317",
+    "name": "Chethalayod Health centre",
+    "lat": 11.624336,
+    "lng": 75.685366,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_803549517",
+    "name": "chokli medical hospital parking ground",
+    "lat": 11.725549,
+    "lng": 75.557744,
+    "address": "Chockli",
+    "phone": ""
+  },
+  {
+    "id": "way_962260845",
+    "name": "Chyavana Ayur Retreat Ayurveda Hospital Thekkumthara",
+    "lat": 11.647443,
+    "lng": 76.039325,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10726285484",
+    "name": "CICS Medical and Dialysis Centre",
+    "lat": 11.206588,
+    "lng": 75.814791,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6950401368",
+    "name": "Cims Hospital",
+    "lat": 11.318486,
+    "lng": 75.943366,
+    "address": "Ramnagar Road",
+    "phone": ""
+  },
+  {
+    "id": "node_7472923837",
+    "name": "CISCO Hospital",
+    "lat": 11.246898,
+    "lng": 75.779031,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464337",
+    "name": "City Eye Foundation",
+    "lat": 11.255225,
+    "lng": 75.784162,
+    "address": "Pavamani Road, Tazhekkod, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7500465109",
+    "name": "Clims Hospital",
+    "lat": 11.318479,
+    "lng": 75.943378,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7492515807",
+    "name": "clinic",
+    "lat": 11.674383,
+    "lng": 75.635619,
+    "address": "Vadakara - Nadapuram Road, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7389173291",
+    "name": "Co operative hospital",
+    "lat": 11.589717,
+    "lng": 75.595347,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8293037111",
+    "name": "Co operative hospital",
+    "lat": 11.129525,
+    "lng": 76.003014,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7523547270",
+    "name": "Commumity Health Centre Orkatteri",
+    "lat": 11.654112,
+    "lng": 75.600479,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_763029796",
+    "name": "Communinty Health Centre Meppadi",
+    "lat": 11.558393,
+    "lng": 76.13077,
+    "address": "Calicut - Vythiri - Gudalur Road, Meppadi",
+    "phone": ""
+  },
+  {
+    "id": "node_7516509623",
+    "name": "Community Health Center Cheruvadi",
+    "lat": 11.263987,
+    "lng": 75.999018,
+    "address": "pottammal health centre road, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9063647194",
+    "name": "Community Health Center Kodanchery",
+    "lat": 11.436265,
+    "lng": 76.007758,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9063693069",
+    "name": "Community Health Center Koduvally",
+    "lat": 11.360011,
+    "lng": 75.912864,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_790290098",
+    "name": "Community Health Center Kunnumal",
+    "lat": 11.676479,
+    "lng": 75.702439,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_253268857",
+    "name": "Community Health Center Porunnanore",
+    "lat": 11.751139,
+    "lng": 76.004812,
+    "address": "Peechamkode, Peechamkode",
+    "phone": ""
+  },
+  {
+    "id": "node_8881633811",
+    "name": "Community Health Center Thiruvallur",
+    "lat": 11.589773,
+    "lng": 75.689502,
+    "address": "Kanjarattuthara,Perinjerikadavu Road, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9931371969",
+    "name": "Community Health Center, Thiruvangoor",
+    "lat": 11.383893,
+    "lng": 75.735144,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_880532247",
+    "name": "Community Health Centre  Orkatteri",
+    "lat": 11.6541,
+    "lng": 75.600482,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10979195019",
+    "name": "Community Health Centre kuttiadi",
+    "lat": 11.654343,
+    "lng": 75.753596,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7525420044",
+    "name": "Community Health Centre Narikkuni",
+    "lat": 11.367423,
+    "lng": 75.863739,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8998310248",
+    "name": "Community Health Centre Olavanna",
+    "lat": 11.233791,
+    "lng": 75.845244,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799281118",
+    "name": "Community Health Centre Panamaram",
+    "lat": 11.738461,
+    "lng": 76.070299,
+    "address": "Panamaram - Vilambukandam, Panamaram",
+    "phone": ""
+  },
+  {
+    "id": "way_982240822",
+    "name": "Community Health Centre Panamaram",
+    "lat": 11.738563,
+    "lng": 76.070093,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1097620007",
+    "name": "Community Health Centre Panamaram",
+    "lat": 11.738538,
+    "lng": 76.070516,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1097620008",
+    "name": "Community Health Centre Panamaram",
+    "lat": 11.738592,
+    "lng": 76.070369,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1097620010",
+    "name": "Community Health Centre Panamaram",
+    "lat": 11.738477,
+    "lng": 76.070094,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1097620798",
+    "name": "Community Health Centre Panamaram",
+    "lat": 11.738375,
+    "lng": 76.070465,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_2000118622",
+    "name": "Community Health Centre Porunnanore",
+    "lat": 11.751029,
+    "lng": 76.004825,
+    "address": "Kattichira Maqam Road, Peechamkode",
+    "phone": ""
+  },
+  {
+    "id": "way_846674090",
+    "name": "Community Health Centre Thariyode",
+    "lat": 11.655373,
+    "lng": 75.995855,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8998310250",
+    "name": "Community Health Centre Thiruvalloor",
+    "lat": 11.591592,
+    "lng": 75.6726,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_880561642",
+    "name": "Community Health Centre Ulliyeri",
+    "lat": 11.443549,
+    "lng": 75.772135,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_804101294",
+    "name": "Community Health Centre Valayam",
+    "lat": 11.722164,
+    "lng": 75.668308,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799397911",
+    "name": "Community health Centre, Peruvallur",
+    "lat": 11.120066,
+    "lng": 75.940217,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8998310247",
+    "name": "Community Health Centre, Peruvallur",
+    "lat": 11.104017,
+    "lng": 75.925166,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7492418882",
+    "name": "composite regional centre for skill",
+    "lat": 11.279716,
+    "lng": 75.845396,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464332",
+    "name": "Comtrust Eye Hospital",
+    "lat": 11.28172,
+    "lng": 75.986656,
+    "address": "Kodiyathur",
+    "phone": ""
+  },
+  {
+    "id": "way_265076135",
+    "name": "Comtrust Eye Hospital",
+    "lat": 11.253032,
+    "lng": 75.793289,
+    "address": "Mini Bye Pass Road, Puthiyara, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_7252204775",
+    "name": "Cradle Hospital",
+    "lat": 11.243671,
+    "lng": 75.836682,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10254985459",
+    "name": "CRC Kozikode campus",
+    "lat": 11.271739,
+    "lng": 75.825093,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_790027711",
+    "name": "Dawas laboratory and pharmacy",
+    "lat": 11.151324,
+    "lng": 75.914719,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_3721744073",
+    "name": "Daya Hospital",
+    "lat": 11.196207,
+    "lng": 76.134876,
+    "address": "Pathappiriyam, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642317",
+    "name": "Deeja Hospital",
+    "lat": 11.564157,
+    "lng": 75.756607,
+    "address": "Perambra",
+    "phone": ""
+  },
+  {
+    "id": "node_14411612638",
+    "name": "Dentaline Dentistry",
+    "lat": 11.261101,
+    "lng": 75.801926,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_797664533",
+    "name": "dentzz multi speciality",
+    "lat": 11.75297,
+    "lng": 75.616421,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10254959507",
+    "name": "Department of Physiotherapy, CRC Kozhikode",
+    "lat": 11.271951,
+    "lng": 75.825343,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800711367",
+    "name": "diasman",
+    "lat": 11.142087,
+    "lng": 75.971482,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7515413006",
+    "name": "district ayurvedic hospital",
+    "lat": 11.617161,
+    "lng": 76.0814,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10222978158",
+    "name": "District Ayurvedic Hospital",
+    "lat": 11.291298,
+    "lng": 75.758937,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10113293168",
+    "name": "District Early Intervention Centre",
+    "lat": 11.634253,
+    "lng": 76.089545,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6884943487",
+    "name": "District Hospital Blood Bank Manjeri",
+    "lat": 11.116139,
+    "lng": 76.120851,
+    "address": "Manjeri",
+    "phone": "+91-4832766880"
+  },
+  {
+    "id": "node_10656700009",
+    "name": "District TB Centre",
+    "lat": 11.254894,
+    "lng": 75.798902,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800679976",
+    "name": "District TB Centre",
+    "lat": 11.254898,
+    "lng": 75.799595,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7476838850",
+    "name": "District TB Centre, Manjeri",
+    "lat": 11.137502,
+    "lng": 76.115233,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7724366142",
+    "name": "DMS Hospital",
+    "lat": 11.113724,
+    "lng": 75.890416,
+    "address": "Chelari, Malappuram",
+    "phone": ""
+  },
+  {
+    "id": "way_799279588",
+    "name": "Dr Sreekanth Eye Hospital",
+    "lat": 11.258289,
+    "lng": 75.803229,
+    "address": "KOZHIKODE, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10120260289",
+    "name": "Dr. KP Menon Memmorial Hospital",
+    "lat": 11.624965,
+    "lng": 75.628887,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642328",
+    "name": "Dr. Kripal's Hospital",
+    "lat": 11.384094,
+    "lng": 75.733737,
+    "address": "Thiruvangoor",
+    "phone": ""
+  },
+  {
+    "id": "node_6953167238",
+    "name": "Dr. Manoj's ENT Super Speciality Institute and Research Centre",
+    "lat": 11.290861,
+    "lng": 75.775453,
+    "address": "2/44-A, East Hill Junction, West Hill Post, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "way_742760567",
+    "name": "Dr. Manoj's ENT Super Speciality Institute and Research Centre",
+    "lat": 11.290776,
+    "lng": 75.775453,
+    "address": "East Hill Road, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642276",
+    "name": "Dr. O Ali's Shade Medical Centre",
+    "lat": 11.65555,
+    "lng": 75.753911,
+    "address": "Kuttiady",
+    "phone": ""
+  },
+  {
+    "id": "node_7518475244",
+    "name": "Dr.shahdi's homeopathic..",
+    "lat": 11.285706,
+    "lng": 75.987566,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963276",
+    "name": "Elaj Ayurvedic Hospital",
+    "lat": 11.634191,
+    "lng": 76.12005,
+    "address": "Muttil",
+    "phone": ""
+  },
+  {
+    "id": "way_1495381277",
+    "name": "Elettil Hospital",
+    "lat": 11.39758,
+    "lng": 75.885156,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642300",
+    "name": "Emjay Hospital",
+    "lat": 11.624111,
+    "lng": 75.627431,
+    "address": "Villiappally",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642320",
+    "name": "Empees Holistic Hospital",
+    "lat": 11.562127,
+    "lng": 75.757569,
+    "address": "Perambra",
+    "phone": ""
+  },
+  {
+    "id": "way_657309776",
+    "name": "EMS Hospital",
+    "lat": 11.557644,
+    "lng": 75.763477,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7724535558",
+    "name": "Ernad Hospital, Manjeri",
+    "lat": 11.118954,
+    "lng": 76.117957,
+    "address": "Karuvambram, Manjeri",
+    "phone": ""
+  },
+  {
+    "id": "node_10705880168",
+    "name": "ESI Dispensary, Meenchanda",
+    "lat": 11.219321,
+    "lng": 75.795467,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464316",
+    "name": "Esi Hospital",
+    "lat": 11.278684,
+    "lng": 75.782923,
+    "address": "Eranhippalam",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464306",
+    "name": "ESI Hospital",
+    "lat": 11.174269,
+    "lng": 75.834333,
+    "address": "Mannarpadam, Feroke",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642296",
+    "name": "ESI Hospital, Chemmanchery",
+    "lat": 11.396211,
+    "lng": 75.728493,
+    "address": "Pookkad",
+    "phone": ""
+  },
+  {
+    "id": "way_895809776",
+    "name": "Eye Care Centre",
+    "lat": 11.306488,
+    "lng": 75.878905,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464357",
+    "name": "Eye Hospital",
+    "lat": 11.185705,
+    "lng": 75.841079,
+    "address": "Petta, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9412120160",
+    "name": "F H C Odakkayam",
+    "lat": 11.239572,
+    "lng": 76.082932,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464335",
+    "name": "F R Prime Day Care Hospital",
+    "lat": 11.303983,
+    "lng": 75.872673,
+    "address": "Kunnamangalam",
+    "phone": ""
+  },
+  {
+    "id": "way_799300979",
+    "name": "Family Health  Centre Pozhuthana",
+    "lat": 11.587556,
+    "lng": 76.021725,
+    "address": "Pozhuthana, Pozhuthana",
+    "phone": ""
+  },
+  {
+    "id": "node_9170904755",
+    "name": "family health center",
+    "lat": 11.363879,
+    "lng": 75.823964,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_973214230",
+    "name": "Family Health Center Edacheri",
+    "lat": 11.701186,
+    "lng": 75.609422,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8881627460",
+    "name": "Family Health Center Nochad",
+    "lat": 11.52338,
+    "lng": 75.757055,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9062864592",
+    "name": "Family Health Center Omassery",
+    "lat": 11.372159,
+    "lng": 75.962449,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8881574726",
+    "name": "Family Health Center Puduppadi",
+    "lat": 11.48151,
+    "lng": 75.981171,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8881580907",
+    "name": "Family Health Center Ramanattukara",
+    "lat": 11.176448,
+    "lng": 75.877048,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_797943966",
+    "name": "Family Health Center Vadakara",
+    "lat": 11.600835,
+    "lng": 75.577887,
+    "address": "FHC Vatakara,Thazheangadi,Vatakara,673103, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8901256417",
+    "name": "Family Health center Vazhakkad",
+    "lat": 11.247279,
+    "lng": 75.951292,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8865114460",
+    "name": "Family Health Center Villyapally",
+    "lat": 11.627693,
+    "lng": 75.64576,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9060531360",
+    "name": "Family Health Center, Kottur",
+    "lat": 11.49372,
+    "lng": 75.812186,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9898896546",
+    "name": "Family Health Center, Kunnamangalam",
+    "lat": 11.305211,
+    "lng": 75.889517,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_805121635",
+    "name": "Family Health Center, Meppayyur",
+    "lat": 11.530756,
+    "lng": 75.709946,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1084062616",
+    "name": "Family Health Center, Varadhoor",
+    "lat": 11.699584,
+    "lng": 76.105778,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_858178631",
+    "name": "Family Health Center, Vengapally",
+    "lat": 11.649368,
+    "lng": 76.040204,
+    "address": "Thekkumthara P O, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7479173997",
+    "name": "Family Health centre  Edavaka",
+    "lat": 11.776422,
+    "lng": 75.976487,
+    "address": "Mananthavady - Kallodi - Makkiyad Road, Pallikkal",
+    "phone": ""
+  },
+  {
+    "id": "node_8998387386",
+    "name": "Family Health Centre Edavaka",
+    "lat": 11.77164,
+    "lng": 75.963795,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799032438",
+    "name": "Family Health Centre Kakkodi",
+    "lat": 11.318716,
+    "lng": 75.80055,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_941428317",
+    "name": "Family Health Centre Kottathara",
+    "lat": 11.666379,
+    "lng": 76.0112,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_982903998",
+    "name": "Family Health Centre Madappally",
+    "lat": 11.645679,
+    "lng": 75.563153,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_880556333",
+    "name": "Family Health Centre Maruthumkara",
+    "lat": 11.643739,
+    "lng": 75.790903,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7130228002",
+    "name": "Family Health Centre Meppadi",
+    "lat": 11.558499,
+    "lng": 76.130717,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1565499577",
+    "name": "FAMILY HEALTH CENTRE THENHIPALAM",
+    "lat": 11.110799,
+    "lng": 75.881885,
+    "address": "Chelari - Chenakkalangadi-Mathapuzha Kootumuchi Road, CHELARI",
+    "phone": ""
+  },
+  {
+    "id": "node_8998387388",
+    "name": "Family Health Centre Vengapally",
+    "lat": 11.630354,
+    "lng": 76.033325,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_974228286",
+    "name": "Family health Centre, Athanikkal",
+    "lat": 11.12927,
+    "lng": 75.850945,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801442547",
+    "name": "Family Health Centre, Chorode",
+    "lat": 11.627294,
+    "lng": 75.5922,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800818825",
+    "name": "Family Health Centre, Kuzhimanna",
+    "lat": 11.179451,
+    "lng": 76.002943,
+    "address": "Kizhisseri-Mundakulam Road, kizhisseri",
+    "phone": ""
+  },
+  {
+    "id": "node_8889510767",
+    "name": "Family Health Centre, Panangad",
+    "lat": 11.465748,
+    "lng": 75.835809,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_958224992",
+    "name": "Family Health Centre, Pulikkal",
+    "lat": 11.171483,
+    "lng": 75.938018,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10598240990",
+    "name": "Family Health Centre, Puthiyappa",
+    "lat": 11.312656,
+    "lng": 75.751119,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1007062066",
+    "name": "Family Health Centre,moodadi",
+    "lat": 11.482318,
+    "lng": 75.662117,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800819914",
+    "name": "Family Health Centre,Morayur",
+    "lat": 11.133363,
+    "lng": 76.017301,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6886617244",
+    "name": "Fathima Hospital",
+    "lat": 11.261989,
+    "lng": 75.780123,
+    "address": "Bank Road",
+    "phone": "+91-4952766630;04952766640"
+  },
+  {
+    "id": "way_386991359",
+    "name": "Fatima Mata Mission Hospital",
+    "lat": 11.614438,
+    "lng": 76.078901,
+    "address": "Kalpetta",
+    "phone": ""
+  },
+  {
+    "id": "way_799035611",
+    "name": "Feroke Taluk Government Hospital",
+    "lat": 11.181921,
+    "lng": 75.841242,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800683868",
+    "name": "General hospital",
+    "lat": 11.265123,
+    "lng": 75.775726,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_14379734340",
+    "name": "General Hospital",
+    "lat": 11.633829,
+    "lng": 76.089443,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_350135450",
+    "name": "General Hospital Manjeri",
+    "lat": 11.116266,
+    "lng": 76.120921,
+    "address": "Tirur - Malappuram - Manjeri Road, Manjeri",
+    "phone": ""
+  },
+  {
+    "id": "node_14411612639",
+    "name": "Glensten Pharma",
+    "lat": 11.260977,
+    "lng": 75.801973,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7472782887",
+    "name": "gmc speciality ortho hospital",
+    "lat": 11.273359,
+    "lng": 75.777045,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7998684099",
+    "name": "Gov.Veterinary Hospital",
+    "lat": 11.553311,
+    "lng": 76.130823,
+    "address": "Kalpetta - Meppadi Road, Meppadi",
+    "phone": ""
+  },
+  {
+    "id": "node_9948694315",
+    "name": "Government Ayurveda Dispensary, Kadiyangad",
+    "lat": 11.538803,
+    "lng": 75.798432,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10015117864",
+    "name": "Government Ayurveda Dispensary, Narakkode",
+    "lat": 11.513865,
+    "lng": 75.70236,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7629062780",
+    "name": "Government Ayurveda Hospital",
+    "lat": 11.720002,
+    "lng": 75.53519,
+    "address": "Bus Stop, Punnol",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963303",
+    "name": "Government Ayurveda Hospital",
+    "lat": 11.760189,
+    "lng": 76.006843,
+    "address": "Nalloornad",
+    "phone": ""
+  },
+  {
+    "id": "node_8901275118",
+    "name": "Government Ayurveda hospital Akkode",
+    "lat": 11.234264,
+    "lng": 75.916078,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10682723878",
+    "name": "Government Ayurvedic Dispensary",
+    "lat": 11.706291,
+    "lng": 75.720344,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9265949059",
+    "name": "Government Ayurvedic Dispensary, Padinjarathara",
+    "lat": 11.694087,
+    "lng": 75.982735,
+    "address": "State Highway - 54 (Hill Highway), Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_934389240",
+    "name": "Government Ayurvedic Hospital, Kumbalad",
+    "lat": 11.671541,
+    "lng": 76.101952,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8880562417",
+    "name": "Government Dental College, Kozhikode",
+    "lat": 11.272583,
+    "lng": 75.834611,
+    "address": "Kozhikode",
+    "phone": "+91-495 235 6781"
+  },
+  {
+    "id": "node_7725963291",
+    "name": "Government District Homoeo Hospital",
+    "lat": 11.752888,
+    "lng": 76.038589,
+    "address": "Anjukunnu",
+    "phone": ""
+  },
+  {
+    "id": "node_7472933912",
+    "name": "Government District Hospital,  Vadakara",
+    "lat": 11.598591,
+    "lng": 75.596598,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1085335086",
+    "name": "Government Eye hospital, kariyambadi",
+    "lat": 11.682472,
+    "lng": 76.133204,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10113779000",
+    "name": "Government General Hospital",
+    "lat": 11.603591,
+    "lng": 76.084177,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10239511637",
+    "name": "Government General Hospital, Vellayil",
+    "lat": 11.256749,
+    "lng": 75.770913,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_839020223",
+    "name": "Government Health Centre Kuzhimanna",
+    "lat": 11.175442,
+    "lng": 76.005472,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9944474865",
+    "name": "Government Homeo Dispensary",
+    "lat": 11.689673,
+    "lng": 75.797366,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10706254955",
+    "name": "Government Homeo Dispensary",
+    "lat": 11.226337,
+    "lng": 75.791466,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10725353407",
+    "name": "Government Homeo Dispensary",
+    "lat": 11.239545,
+    "lng": 75.79781,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10722584972",
+    "name": "Government Homeo Dispensary, Malaparambu",
+    "lat": 11.287331,
+    "lng": 75.801954,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10113922545",
+    "name": "Government Homeopathic College & Hospital",
+    "lat": 11.287459,
+    "lng": 75.785942,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9307724901",
+    "name": "Government Homeopathy Dispensary",
+    "lat": 11.191031,
+    "lng": 75.858235,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8902694599",
+    "name": "Government Homeopathy Hospital",
+    "lat": 11.53959,
+    "lng": 75.747957,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10684969565",
+    "name": "Government Homoeo Dispensary, Valayam",
+    "lat": 11.72151,
+    "lng": 75.670371,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_804661719",
+    "name": "GOVERNMENT HOSPITAL OF DERMATOLOGY CHEVAYUR",
+    "lat": 11.27283,
+    "lng": 75.825588,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800926072",
+    "name": "Government Hospital of Dermatology, Chevayur",
+    "lat": 11.272319,
+    "lng": 75.824791,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1335328437",
+    "name": "Government Hospital, Kottaparambu",
+    "lat": 11.251092,
+    "lng": 75.784235,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7111517856",
+    "name": "Government Hospital, Palloor",
+    "lat": 11.732216,
+    "lng": 75.541889,
+    "address": "Main Road Palloor, Kozhikode",
+    "phone": "4902338028"
+  },
+  {
+    "id": "way_221071619",
+    "name": "Government Leprosy Hospital",
+    "lat": 11.272787,
+    "lng": 75.825599,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_804699183",
+    "name": "Government Medical College Hospital Manjeri",
+    "lat": 11.116346,
+    "lng": 76.12071,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10274850312",
+    "name": "Government Medical College, Kozhikode",
+    "lat": 11.272362,
+    "lng": 75.836812,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_958858617",
+    "name": "Government Medical College, Kozhikode",
+    "lat": 11.272491,
+    "lng": 75.836833,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7483441864",
+    "name": "government medical hospital",
+    "lat": 11.151804,
+    "lng": 75.96265,
+    "address": "Calicut-Malappuram-Palakkad Highway NH 966, kunnummal, kondotty",
+    "phone": ""
+  },
+  {
+    "id": "node_8675438336",
+    "name": "Government Mental Health Centre, Kuthiravattom",
+    "lat": 11.254161,
+    "lng": 75.800401,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_880536688",
+    "name": "Government Taluk Head Quarter Hospital, Nadapuram",
+    "lat": 11.682111,
+    "lng": 75.652244,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799035610",
+    "name": "Government Taluk Hospital Kuttiady",
+    "lat": 11.654833,
+    "lng": 75.749634,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800620468",
+    "name": "Government Taluk Hospital,Feroke,Kozhikode",
+    "lat": 11.176545,
+    "lng": 75.831272,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_1080750906",
+    "name": "Government Taluk Hospital,Koyilandy",
+    "lat": 11.442541,
+    "lng": 75.692604,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799290259",
+    "name": "Government Tribal Hospital",
+    "lat": 11.755665,
+    "lng": 75.981259,
+    "address": "Ambedkar Road, Nlloornad",
+    "phone": ""
+  },
+  {
+    "id": "node_8693012618",
+    "name": "GOVERNMENT UNANI DISPENSARY",
+    "lat": 11.245002,
+    "lng": 75.975814,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9905528674",
+    "name": "Government Unani Dispensary, Karassery",
+    "lat": 11.316209,
+    "lng": 76.006544,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7522189559",
+    "name": "government vetinary hospital",
+    "lat": 11.170051,
+    "lng": 75.845162,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10113400087",
+    "name": "Government Women and Children Hospital",
+    "lat": 11.250657,
+    "lng": 75.782978,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9117110237",
+    "name": "Govt .Ayurvedic Hospital,Mundakkulam",
+    "lat": 11.188112,
+    "lng": 75.972622,
+    "address": "Ayurvedic Hospital, Mundakkulam",
+    "phone": ""
+  },
+  {
+    "id": "node_9431914262",
+    "name": "govt aurvedhic hospital chaliyappuram",
+    "lat": 11.252456,
+    "lng": 75.978776,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10120235425",
+    "name": "Govt Ayurveda hospital",
+    "lat": 11.58683,
+    "lng": 75.61951,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10115023283",
+    "name": "Govt Ayurveda Hospital Anackampoyil",
+    "lat": 11.438058,
+    "lng": 76.059735,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8200640456",
+    "name": "Govt Homeo Dispensary, Parambil Bazhar",
+    "lat": 11.308514,
+    "lng": 75.824564,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7526568110",
+    "name": "govt hospital",
+    "lat": 11.369153,
+    "lng": 75.863202,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800663263",
+    "name": "govt hospital, vellimaadukunnu",
+    "lat": 11.290766,
+    "lng": 75.817088,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1574742220",
+    "name": "Govt Mental Health Centre Kozhikode",
+    "lat": 11.255078,
+    "lng": 75.800804,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7486803587",
+    "name": "Govt Primary Health Centre Chelembra",
+    "lat": 11.148326,
+    "lng": 75.876063,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800503675",
+    "name": "Govt Primary Health Centre Kizhuparamba",
+    "lat": 11.249364,
+    "lng": 76.019436,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7488275863",
+    "name": "Govt Primary Health Centre Muthuvalloor",
+    "lat": 11.189345,
+    "lng": 75.976376,
+    "address": "Kekkepuram - Vallikkattukundil, Mundakkulam",
+    "phone": ""
+  },
+  {
+    "id": "node_7486940508",
+    "name": "Govt Primary Health Centre Nediyiruppu",
+    "lat": 11.128191,
+    "lng": 75.975369,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7476401155",
+    "name": "Govt Primary Health Centre Odakkayam",
+    "lat": 11.2394,
+    "lng": 76.0829,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_2721725334",
+    "name": "Govt Vetinery Hospital",
+    "lat": 11.113202,
+    "lng": 75.891678,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_963122093",
+    "name": "Govt. Ayurveda Dispensary",
+    "lat": 11.261114,
+    "lng": 75.90314,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_316800950",
+    "name": "Govt. Ayurveda Hospital",
+    "lat": 11.291322,
+    "lng": 75.759108,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10106466324",
+    "name": "Govt. Ayurveda Hospital Kheeriyanghadi",
+    "lat": 11.646193,
+    "lng": 75.658157,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_972765165",
+    "name": "Govt. Homoeo Dispensary, Pookkottur",
+    "lat": 11.094921,
+    "lng": 76.064982,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800612923",
+    "name": "Govt. hospital, vellimaadukunnu, Kozhikode",
+    "lat": 11.290778,
+    "lng": 75.816978,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800623351",
+    "name": "Govt. taluk hospital, petta ,feroke, Kozhikode",
+    "lat": 11.182203,
+    "lng": 75.841405,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9484371489",
+    "name": "Govt.Ayurveda dispensary,Gothambroad",
+    "lat": 11.280942,
+    "lng": 76.014982,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10123028693",
+    "name": "Govt.Ayurveda Hospital",
+    "lat": 11.688528,
+    "lng": 75.543298,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7492414175",
+    "name": "GOVT.Medical College Hospital casuality",
+    "lat": 11.271869,
+    "lng": 75.836458,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7471896412",
+    "name": "Govt.Taluk Hospital Areacode",
+    "lat": 11.233941,
+    "lng": 76.049855,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7724535536",
+    "name": "Grace Homoeo Hospital",
+    "lat": 11.24628,
+    "lng": 76.046208,
+    "address": "Areecode, Pathanapuram",
+    "phone": ""
+  },
+  {
+    "id": "way_1335881647",
+    "name": "H M L Hospital",
+    "lat": 11.583753,
+    "lng": 76.014387,
+    "address": "Parakkunn, Pozhuthana",
+    "phone": ""
+  },
+  {
+    "id": "way_802803158",
+    "name": "Haritha Ayurvedha Hospital",
+    "lat": 11.318035,
+    "lng": 75.947877,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_798638481",
+    "name": "Health and Family Welfare Training Centre, Kozhikode",
+    "lat": 11.29488,
+    "lng": 75.803026,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8902803917",
+    "name": "Health Sub Center Mundumuzhi",
+    "lat": 11.2456,
+    "lng": 75.935099,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10056287145",
+    "name": "Health Sub Centre, Valiyakolly",
+    "lat": 11.427032,
+    "lng": 76.015908,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8904914917",
+    "name": "Health Subcenter Elamaram",
+    "lat": 11.257323,
+    "lng": 75.971574,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642279",
+    "name": "Hiba Hospital",
+    "lat": 11.601396,
+    "lng": 75.793282,
+    "address": "Panthirikkara, Changaroth",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464360",
+    "name": "High Life Ayurvedic Hospital",
+    "lat": 11.315607,
+    "lng": 75.998128,
+    "address": "Mukkam Road, Mukkam",
+    "phone": ""
+  },
+  {
+    "id": "node_6726220528",
+    "name": "Holy Cross Hospital, Kedencherry",
+    "lat": 11.429928,
+    "lng": 76.004236,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_362592521",
+    "name": "Homeo College and Hospital",
+    "lat": 11.287449,
+    "lng": 75.785957,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9833170961",
+    "name": "HOMEO DESPENSARY NEAR ITI",
+    "lat": 11.222893,
+    "lng": 76.037093,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9170905146",
+    "name": "homeo dispencery",
+    "lat": 11.357405,
+    "lng": 75.80765,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_999224089",
+    "name": "homeo dispencery",
+    "lat": 11.324258,
+    "lng": 75.935884,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_992610870",
+    "name": "homeo dispencery chelannur",
+    "lat": 11.357411,
+    "lng": 75.807652,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10056226579",
+    "name": "Homeo Dispensary",
+    "lat": 11.438846,
+    "lng": 76.039688,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1080463555",
+    "name": "Homeo Dispensary Pallimukku",
+    "lat": 11.688494,
+    "lng": 76.072566,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8659041915",
+    "name": "Homeo Dispensary, Madakkimala",
+    "lat": 11.66503,
+    "lng": 76.084048,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1182838565",
+    "name": "Homeo Dispenseri",
+    "lat": 11.48679,
+    "lng": 75.629847,
+    "address": "Thikkodi, Koozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464375",
+    "name": "Homeopathic Hospital",
+    "lat": 11.176149,
+    "lng": 75.827376,
+    "address": "Feroke",
+    "phone": ""
+  },
+  {
+    "id": "node_10703714020",
+    "name": "Homeopathic Hospital, Muthukadu",
+    "lat": 11.581391,
+    "lng": 75.812953,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10108757212",
+    "name": "Homeopathy dispensary, Ayancheri",
+    "lat": 11.625958,
+    "lng": 75.674955,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7460373381",
+    "name": "Homeopothic Clinic",
+    "lat": 11.755035,
+    "lng": 75.615454,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10123098404",
+    "name": "Homio Dispensary",
+    "lat": 11.366975,
+    "lng": 76.011372,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9484237894",
+    "name": "Homio dispensary ,Pannikode",
+    "lat": 11.271601,
+    "lng": 76.002083,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_956288772",
+    "name": "Hospital Ground",
+    "lat": 11.082285,
+    "lng": 75.951797,
+    "address": "Kunnumpuram - Kakkad Road, malappuram",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464352",
+    "name": "Hygiene Hospital for Naturopathy & Yoga",
+    "lat": 11.292863,
+    "lng": 75.976965,
+    "address": "Pulpuramba, Chennamangallur Road, Mukkam",
+    "phone": ""
+  },
+  {
+    "id": "way_1574742219",
+    "name": "Imhans Rehabilitation Centre",
+    "lat": 11.255592,
+    "lng": 75.802092,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801984151",
+    "name": "Institute of Maternal and Child Health(IMCH), Cheruppa",
+    "lat": 11.272057,
+    "lng": 75.838789,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7492418916",
+    "name": "Institute of Mental health and Neuro science",
+    "lat": 11.279232,
+    "lng": 75.844885,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_3668681273",
+    "name": "Institute of Palliative Medicine",
+    "lat": 11.277774,
+    "lng": 75.84421,
+    "address": "Kozhikode Medical College P.O, Kozhikode, Kerala",
+    "phone": "+91.495.2354166"
+  },
+  {
+    "id": "way_365670937",
+    "name": "Institute of Palliative Medicine",
+    "lat": 11.277814,
+    "lng": 75.844582,
+    "address": "Medical College Karanthur Road, Kozhikode, Kerala",
+    "phone": ""
+  },
+  {
+    "id": "way_378456990",
+    "name": "Iqraa Community Hospital, Thottilpalam",
+    "lat": 11.672983,
+    "lng": 75.772042,
+    "address": "Thottilpalam",
+    "phone": ""
+  },
+  {
+    "id": "node_7484908804",
+    "name": "Iqraa hospital",
+    "lat": 11.286548,
+    "lng": 75.797693,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_46227015",
+    "name": "Iqraa Hospital",
+    "lat": 11.286195,
+    "lng": 75.797767,
+    "address": "Wayanad Road, Malaparamba P.O.",
+    "phone": ""
+  },
+  {
+    "id": "way_845815103",
+    "name": "Iqraa Hospital Vazhakkad",
+    "lat": 11.248146,
+    "lng": 75.950886,
+    "address": "vazhakkad",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464334",
+    "name": "Janatha Eye Care",
+    "lat": 11.178144,
+    "lng": 75.865217,
+    "address": "Palakkad, Ramanattukara",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642265",
+    "name": "Janatha Hospital",
+    "lat": 11.603537,
+    "lng": 75.584998,
+    "address": "V O Road, Veerancheri",
+    "phone": ""
+  },
+  {
+    "id": "node_14451663573",
+    "name": "JRC Pharma",
+    "lat": 11.258296,
+    "lng": 75.786513,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464340",
+    "name": "Jubilee Hospital",
+    "lat": 11.200099,
+    "lng": 75.855366,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6956365498",
+    "name": "K J Medical Trust Hospital",
+    "lat": 11.629539,
+    "lng": 76.088562,
+    "address": "Kalpetta",
+    "phone": ""
+  },
+  {
+    "id": "node_6950380212",
+    "name": "K K Hospital",
+    "lat": 11.445474,
+    "lng": 75.837927,
+    "address": "P.O. Vattoli Bazar,Balussery Muku",
+    "phone": ""
+  },
+  {
+    "id": "node_6953410409",
+    "name": "K.M.C. Hospital",
+    "lat": 11.652675,
+    "lng": 75.753711,
+    "address": "Kuttiady",
+    "phone": ""
+  },
+  {
+    "id": "node_2713978335",
+    "name": "Kadalundi Ayurveda Dispensery",
+    "lat": 11.145411,
+    "lng": 75.823093,
+    "address": "Vattapparambu, Kadalundi",
+    "phone": ""
+  },
+  {
+    "id": "node_7490154758",
+    "name": "karuna hospital",
+    "lat": 11.191771,
+    "lng": 75.827582,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464349",
+    "name": "Karuna Hospital",
+    "lat": 11.479404,
+    "lng": 75.998941,
+    "address": "Kaithappoyil, Puduppadi",
+    "phone": ""
+  },
+  {
+    "id": "node_7724535523",
+    "name": "Kattukulangara Ayurveda Hospital",
+    "lat": 11.247738,
+    "lng": 76.050387,
+    "address": "Areacode-Vettilappara Road, Vettilappara",
+    "phone": ""
+  },
+  {
+    "id": "node_6745228398",
+    "name": "KIMS Trust Hospital",
+    "lat": 11.341751,
+    "lng": 75.898595,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800282249",
+    "name": "KKM hospital",
+    "lat": 11.205951,
+    "lng": 75.811564,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7387916446",
+    "name": "KMCT Medical College Hospital",
+    "lat": 11.326108,
+    "lng": 75.97062,
+    "address": "Manassery P.O., Mukkam",
+    "phone": ""
+  },
+  {
+    "id": "node_10979034581",
+    "name": "Koothali polyclinic and diagnostic centre",
+    "lat": 11.588128,
+    "lng": 75.765599,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_378076718",
+    "name": "Korambayil Hospital & Diagnostic Centre",
+    "lat": 11.123166,
+    "lng": 76.125698,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800617304",
+    "name": "Kottaparambu Govt. hospital, Kozhikode",
+    "lat": 11.25106,
+    "lng": 75.783868,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10683402460",
+    "name": "Kottaram Ayurvedic Hospital",
+    "lat": 11.665386,
+    "lng": 75.73446,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_940894051",
+    "name": "Kottaram Ayurvedic Hospital",
+    "lat": 11.665366,
+    "lng": 75.734573,
+    "address": "Narikkoottumchal, Kuttiyadi",
+    "phone": "+91-7592818400"
+  },
+  {
+    "id": "node_4345800492",
+    "name": "Koya's Hospital",
+    "lat": 11.187457,
+    "lng": 75.829691,
+    "address": "Feroke Railway Station Road, Kozhikode",
+    "phone": "+91-4952483805"
+  },
+  {
+    "id": "node_7720642284",
+    "name": "Koyilandy Co-operative Hospital",
+    "lat": 11.447292,
+    "lng": 75.687884,
+    "address": "Koyilandy",
+    "phone": ""
+  },
+  {
+    "id": "node_10310038970",
+    "name": "Kozhikode District Co-Operative Hospital",
+    "lat": 11.276923,
+    "lng": 75.784472,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_5601012878",
+    "name": "Kozhikode District Coop Homeo Hospital",
+    "lat": 11.259107,
+    "lng": 75.784341,
+    "address": "IG Road, Puthiyara, Kozhikode",
+    "phone": "+914952722287"
+  },
+  {
+    "id": "way_656485890",
+    "name": "Kripa Health Care",
+    "lat": 11.742182,
+    "lng": 75.862021,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642272",
+    "name": "Kuttyadi Co-Operative Hospital",
+    "lat": 11.655126,
+    "lng": 75.752952,
+    "address": "Kuttiady",
+    "phone": ""
+  },
+  {
+    "id": "node_6956345382",
+    "name": "Leo Hospital",
+    "lat": 11.604519,
+    "lng": 76.085307,
+    "address": "Near New Bus Stand, Kalpetta",
+    "phone": ""
+  },
+  {
+    "id": "node_1725074778",
+    "name": "Life Save Emergency Medical Services",
+    "lat": 11.272925,
+    "lng": 75.836672,
+    "address": "Kozhikode, Kerala",
+    "phone": ""
+  },
+  {
+    "id": "node_6951412630",
+    "name": "Lisa Hospital",
+    "lat": 11.361585,
+    "lng": 76.012716,
+    "address": "Opp. Sacred Heart Higher Secondary School, Thiruvambadi",
+    "phone": ""
+  },
+  {
+    "id": "node_7478208626",
+    "name": "Lisa Hospital Parking",
+    "lat": 11.361636,
+    "lng": 76.012608,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799586456",
+    "name": "Lisa Parking Ground",
+    "lat": 11.361638,
+    "lng": 76.01262,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10113684541",
+    "name": "Lissa Hospital",
+    "lat": 11.362029,
+    "lng": 76.010526,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10703713970",
+    "name": "Little Flower Hospital, Koodakkolli",
+    "lat": 11.574441,
+    "lng": 75.816983,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963310",
+    "name": "Louise Mount Hospital",
+    "lat": 11.652801,
+    "lng": 76.000014,
+    "address": "Chennalode, Wayanad, Kalpetta",
+    "phone": ""
+  },
+  {
+    "id": "node_2726550932",
+    "name": "M.M.Hospital Ramanattukara",
+    "lat": 11.171064,
+    "lng": 75.875332,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_803314876",
+    "name": "Mahe Government General Hospital",
+    "lat": 11.699299,
+    "lng": 75.536597,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10123135790",
+    "name": "Mahi Hospital",
+    "lat": 11.699297,
+    "lng": 75.53624,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_804543899",
+    "name": "Malabar Cancer Centre",
+    "lat": 11.749408,
+    "lng": 75.523691,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7469470387",
+    "name": "Malabar Eye Hospital;Seventh Day English Medium School",
+    "lat": 11.277693,
+    "lng": 75.780563,
+    "address": "Wayanad Road, Eranhipalam",
+    "phone": ""
+  },
+  {
+    "id": "node_6965686482",
+    "name": "Malabar Hospital and Urology Centre",
+    "lat": 11.280625,
+    "lng": 75.784553,
+    "address": "Eranhipalam, P. O. Civil Station, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_5003019527",
+    "name": "Malabar Hospital, Joint Replacement Centre",
+    "lat": 11.124583,
+    "lng": 76.110919,
+    "address": "Rajiv Gandhi By Pass Road Karuvambrum Post",
+    "phone": "+91-4832805100"
+  },
+  {
+    "id": "way_744287176",
+    "name": "Malabar Hospital, Manjeri",
+    "lat": 11.124539,
+    "lng": 76.110954,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799788417",
+    "name": "Malabar medical center",
+    "lat": 11.141792,
+    "lng": 75.968942,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_372807390",
+    "name": "Malabar Medical College Hospital",
+    "lat": 11.433778,
+    "lng": 75.775261,
+    "address": "Modakallur,Atholi",
+    "phone": ""
+  },
+  {
+    "id": "way_804062364",
+    "name": "Malabar Medical College Rural Hospital",
+    "lat": 11.529559,
+    "lng": 75.708285,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7724535560",
+    "name": "Manassanthi Hospital",
+    "lat": 11.175611,
+    "lng": 75.891912,
+    "address": "Kaithakundu, Ramanattukara",
+    "phone": ""
+  },
+  {
+    "id": "way_95914431",
+    "name": "Manhal Hospital",
+    "lat": 11.472169,
+    "lng": 75.641422,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799048732",
+    "name": "manohar hospital",
+    "lat": 11.246679,
+    "lng": 75.784738,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_12739148198",
+    "name": "Mantradhaara Ayurvaidyasala",
+    "lat": 11.382452,
+    "lng": 75.796126,
+    "address": "Edakkara, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_3560272833",
+    "name": "Manu Memorial Hospital, Manjeri",
+    "lat": 11.128455,
+    "lng": 76.116228,
+    "address": "Melakkam",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464315",
+    "name": "Mar Thoma Hospital Guidance Centre",
+    "lat": 11.272555,
+    "lng": 75.822896,
+    "address": "Chevayoor",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464307",
+    "name": "Markaz Unani Hospital & Research Centre",
+    "lat": 11.304959,
+    "lng": 75.869955,
+    "address": "Wayanad Road, Kunnamangalam",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464324",
+    "name": "Markaz Unani Medical College & Hospital",
+    "lat": 11.47362,
+    "lng": 76.009656,
+    "address": "Puthuppadi, Markaz Knowledge City, Kaithappoyil",
+    "phone": ""
+  },
+  {
+    "id": "way_800750137",
+    "name": "Marmasuthram Hospital",
+    "lat": 11.326542,
+    "lng": 75.744763,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963311",
+    "name": "Mayo Hospital",
+    "lat": 11.632779,
+    "lng": 76.089767,
+    "address": "Muttil, Kalpetta",
+    "phone": ""
+  },
+  {
+    "id": "node_14051212754",
+    "name": "Mayukha Wellness Clinic",
+    "lat": 11.127817,
+    "lng": 75.896599,
+    "address": "Kohinoor-Chenakkal Road, Kohinoor",
+    "phone": ""
+  },
+  {
+    "id": "node_7492418864",
+    "name": "MCH pathology Department",
+    "lat": 11.272172,
+    "lng": 75.837251,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6965694916",
+    "name": "MCH Unit, Cheruppa",
+    "lat": 11.263334,
+    "lng": 75.924973,
+    "address": "Cheruppa P.O.",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464358",
+    "name": "MD Hospital",
+    "lat": 11.176427,
+    "lng": 75.868394,
+    "address": "Palakkad, Ramanattukara",
+    "phone": ""
+  },
+  {
+    "id": "node_7526111446",
+    "name": "medical college",
+    "lat": 11.272484,
+    "lng": 75.837124,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10113293169",
+    "name": "Medical Superintendent Office",
+    "lat": 11.634235,
+    "lng": 76.089704,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10060401695",
+    "name": "MediCare Hospital",
+    "lat": 11.540734,
+    "lng": 75.841458,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_804101301",
+    "name": "Medicheck Vanimel",
+    "lat": 11.718707,
+    "lng": 75.69943,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10258905500",
+    "name": "Meitra Hospital",
+    "lat": 11.301609,
+    "lng": 75.774585,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_594950991",
+    "name": "Meitra Hospital",
+    "lat": 11.301716,
+    "lng": 75.77471,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_803252457",
+    "name": "Melady Health Care Centre",
+    "lat": 11.505878,
+    "lng": 75.627165,
+    "address": "Kundampathi Road, Melady",
+    "phone": ""
+  },
+  {
+    "id": "way_800680893",
+    "name": "Mental hospital, kuthiravattam, Kozhikode",
+    "lat": 11.256434,
+    "lng": 75.799556,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7414506551",
+    "name": "mercy hospital",
+    "lat": 11.148452,
+    "lng": 75.961514,
+    "address": "Kondotty",
+    "phone": ""
+  },
+  {
+    "id": "node_7500080444",
+    "name": "Mercyhospital",
+    "lat": 11.148938,
+    "lng": 75.96079,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7523217246",
+    "name": "Metro Hospital",
+    "lat": 11.245263,
+    "lng": 75.836121,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642275",
+    "name": "Micro Health Care",
+    "lat": 11.655062,
+    "lng": 75.750653,
+    "address": "Kuttiady",
+    "phone": "+91-496 2595098"
+  },
+  {
+    "id": "node_7723464341",
+    "name": "Mist Hills Hospital",
+    "lat": 11.472273,
+    "lng": 75.969443,
+    "address": "Engapuzha, Thamarassery",
+    "phone": ""
+  },
+  {
+    "id": "node_10119365217",
+    "name": "MJ Hospital",
+    "lat": 11.624051,
+    "lng": 75.627303,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642311",
+    "name": "MM Hospital",
+    "lat": 11.444139,
+    "lng": 75.694136,
+    "address": "Koyilandy",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464363",
+    "name": "MOSC Ground",
+    "lat": 11.472735,
+    "lng": 75.968264,
+    "address": "Engapuzha, Puduppadi",
+    "phone": ""
+  },
+  {
+    "id": "node_10723999232",
+    "name": "Mother and Child Hospital",
+    "lat": 11.272277,
+    "lng": 75.838773,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6728926088",
+    "name": "Mother Mary Hospital",
+    "lat": 11.419374,
+    "lng": 75.93446,
+    "address": "Thamarassery, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8665665729",
+    "name": "Mother Medicare, Muttil",
+    "lat": 11.641419,
+    "lng": 76.110442,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_895782128",
+    "name": "MOTHERS CLINIC OLAVANA",
+    "lat": 11.221972,
+    "lng": 75.835,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7459648305",
+    "name": "Mottemmal",
+    "lat": 11.76121,
+    "lng": 75.640301,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7506918005",
+    "name": "mukam homeopathic dispensary",
+    "lat": 11.319997,
+    "lng": 75.968288,
+    "address": "manassery Road, kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7509719375",
+    "name": "MVR Cancer Center",
+    "lat": 11.294378,
+    "lng": 75.946874,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_712270518",
+    "name": "MVR Cancer Center",
+    "lat": 11.295074,
+    "lng": 75.94677,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_5539321221",
+    "name": "MVR Cancer Centre",
+    "lat": 11.294514,
+    "lng": 75.946817,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963274",
+    "name": "N.S Hospital, Chundale",
+    "lat": 11.57436,
+    "lng": 76.058407,
+    "address": "Chundale",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642278",
+    "name": "Naduvannur Metro Hospital",
+    "lat": 11.469216,
+    "lng": 75.772774,
+    "address": "Kozhikode-Kuttiyadi Road, Karumba Poyil, Naduvannur",
+    "phone": ""
+  },
+  {
+    "id": "node_6089949837",
+    "name": "Nalanda Hospital",
+    "lat": 11.455018,
+    "lng": 75.771077,
+    "address": "Puthiyangadi - Koothuparamba Road, Ulliyeri",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464380",
+    "name": "Nalanda Hospital, Ramanattukara",
+    "lat": 11.176982,
+    "lng": 75.870486,
+    "address": "Ramanattukara",
+    "phone": ""
+  },
+  {
+    "id": "way_804149508",
+    "name": "Nandi Day Care Clinic",
+    "lat": 11.473292,
+    "lng": 75.641717,
+    "address": "Kannur-Calicut-Valanchery Highway, moodadi",
+    "phone": ""
+  },
+  {
+    "id": "node_1111336133",
+    "name": "Nandi Hospital",
+    "lat": 11.472928,
+    "lng": 75.642356,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464348",
+    "name": "Nathans Hospital",
+    "lat": 11.304197,
+    "lng": 75.870386,
+    "address": "Kunnamangalam",
+    "phone": ""
+  },
+  {
+    "id": "node_10308077475",
+    "name": "National Hospital",
+    "lat": 11.259565,
+    "lng": 75.781159,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464367",
+    "name": "Nature Care Naturopathy Hospital, Mukkam",
+    "lat": 11.326592,
+    "lng": 75.991802,
+    "address": "Mukkam",
+    "phone": ""
+  },
+  {
+    "id": "node_9896588158",
+    "name": "Naturopathy Hospital and Yoga Center, Kuttikkattoor",
+    "lat": 11.266879,
+    "lng": 75.871757,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_5274933955",
+    "name": "navodaya hospital",
+    "lat": 11.738761,
+    "lng": 76.073678,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464318",
+    "name": "NC Hospital",
+    "lat": 11.304892,
+    "lng": 76.000547,
+    "address": "Odatheru Karassery, Mukkam",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464326",
+    "name": "Nethra Foundation Eye Hospital",
+    "lat": 11.422426,
+    "lng": 75.937538,
+    "address": "Chungam, Thamarassery",
+    "phone": ""
+  },
+  {
+    "id": "node_7484382477",
+    "name": "NHM Primary Health Centre",
+    "lat": 11.20584,
+    "lng": 75.811612,
+    "address": "Cheruvannur, Nallalam, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7528129785",
+    "name": "nhsc hospital",
+    "lat": 11.317412,
+    "lng": 75.797503,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642295",
+    "name": "Nighingale Medical Mission",
+    "lat": 11.486966,
+    "lng": 75.691109,
+    "address": "Viyyur, Koyilandy",
+    "phone": ""
+  },
+  {
+    "id": "node_5333590677",
+    "name": "Nithyananda Sidha Marmma Ayurveda Hospital",
+    "lat": 11.440728,
+    "lng": 75.702079,
+    "address": "Kothamangalam,Koyilandy",
+    "phone": ""
+  },
+  {
+    "id": "node_10216522333",
+    "name": "NPK Medical Center",
+    "lat": 11.342774,
+    "lng": 75.740508,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6908032054",
+    "name": "Nucleus Health Care Multi-Speciality Hospital",
+    "lat": 11.686528,
+    "lng": 75.656386,
+    "address": "Nadapuram",
+    "phone": "+91-4962550354"
+  },
+  {
+    "id": "way_799015065",
+    "name": "NUCLEUS HEALTHCARE PERAMBRA",
+    "lat": 11.558421,
+    "lng": 75.758462,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7472983909",
+    "name": "oasis ayurveda eye hospital",
+    "lat": 11.283126,
+    "lng": 75.787929,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_14437603667",
+    "name": "Opsys Eye Plus",
+    "lat": 11.2588,
+    "lng": 75.790883,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_4356829291",
+    "name": "Ozone Dental Care",
+    "lat": 11.280691,
+    "lng": 75.786983,
+    "address": "Wayanad Road, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_2661740069",
+    "name": "P I Hospital",
+    "lat": 11.419747,
+    "lng": 75.831341,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7459061485",
+    "name": "P.R Kurup Memorial Co-op Hospital",
+    "lat": 11.764133,
+    "lng": 75.618403,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6953570333",
+    "name": "P.V.S. Hospital (P) Ltd.",
+    "lat": 11.242671,
+    "lng": 75.782909,
+    "address": "Railway Station Road, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_9117348946",
+    "name": "Pain and Palliative Care Unit",
+    "lat": 11.208124,
+    "lng": 76.042417,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9117348956",
+    "name": "Pain and Palliative Care unit Vilayil",
+    "lat": 11.208724,
+    "lng": 76.00919,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9483921988",
+    "name": "Paliative Bhavan,Kodiyathur",
+    "lat": 11.280981,
+    "lng": 75.987342,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1028703352",
+    "name": "Paliative Bhavan,Kodiyathur",
+    "lat": 11.280967,
+    "lng": 75.987364,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10108674164",
+    "name": "Palliative Care ,Ayancheri",
+    "lat": 11.626372,
+    "lng": 75.67408,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_1725074780",
+    "name": "Palliative Clinic, Kozhikode City",
+    "lat": 11.245227,
+    "lng": 75.783043,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_5273465231",
+    "name": "Palliyal Dental",
+    "lat": 11.604897,
+    "lng": 76.083624,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_478381364",
+    "name": "Panakkad Said Muhammedali Shihab Thangal Smaraka General Hospital, Manjeri",
+    "lat": 11.116408,
+    "lng": 76.120061,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8002264433",
+    "name": "Pariyaram Sub Center",
+    "lat": 11.64789,
+    "lng": 76.100796,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7501536023",
+    "name": "Payward",
+    "lat": 11.271974,
+    "lng": 75.839441,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8663867971",
+    "name": "PHC CHERUKAVU",
+    "lat": 11.201513,
+    "lng": 75.899773,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_3028236981",
+    "name": "PHC Kakkayam",
+    "lat": 11.551736,
+    "lng": 75.894601,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_11268503259",
+    "name": "PHC KAKKUR",
+    "lat": 11.37795,
+    "lng": 75.830817,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_2722700345",
+    "name": "PHC Kodakkad",
+    "lat": 11.08546,
+    "lng": 75.871479,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7500058493",
+    "name": "PHC Perumanna",
+    "lat": 11.239819,
+    "lng": 75.882219,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10109858991",
+    "name": "PHC subcentre Mangalad",
+    "lat": 11.641785,
+    "lng": 75.653258,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_2723822130",
+    "name": "PHC Thayyilakkadavu",
+    "lat": 11.092232,
+    "lng": 75.876011,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464305",
+    "name": "Poonoor Hospital",
+    "lat": 11.43412,
+    "lng": 75.905264,
+    "address": "Koyilandy - Edavanna Road, Poonoor",
+    "phone": ""
+  },
+  {
+    "id": "way_350136478",
+    "name": "Prasanthi Hospital, Manjeri",
+    "lat": 11.115927,
+    "lng": 76.1186,
+    "address": "15/679, Court Road, Manjeri",
+    "phone": ""
+  },
+  {
+    "id": "node_9062872189",
+    "name": "Primaray Health Center Irivallur",
+    "lat": 11.398321,
+    "lng": 75.817068,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_976882137",
+    "name": "Primary Health Center 24*7, Vazhakkad",
+    "lat": 11.247263,
+    "lng": 75.951247,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9060591383",
+    "name": "Primary Health Center Avala",
+    "lat": 11.591957,
+    "lng": 75.707776,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_3806168900",
+    "name": "Primary Health Center Azhiyur",
+    "lat": 11.678023,
+    "lng": 75.552442,
+    "address": "Panoor - Kunjippalli Road, Kunjippalli",
+    "phone": ""
+  },
+  {
+    "id": "node_9063502618",
+    "name": "Primary Health Center Chekkiad",
+    "lat": 11.732182,
+    "lng": 75.637265,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9063530922",
+    "name": "Primary Health Center Kakkayam",
+    "lat": 11.548737,
+    "lng": 75.89183,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9062560689",
+    "name": "Primary Health Center Kakkur",
+    "lat": 11.389323,
+    "lng": 75.822559,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1083695309",
+    "name": "Primary Health Center Kattippara",
+    "lat": 11.463607,
+    "lng": 75.917893,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9062936100",
+    "name": "Primary Health Center Kayakkodi",
+    "lat": 11.68366,
+    "lng": 75.754073,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801436073",
+    "name": "Primary Health Center Kayanna",
+    "lat": 11.538494,
+    "lng": 75.806178,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9062848290",
+    "name": "Primary Health Center Kizhakoth",
+    "lat": 11.390718,
+    "lng": 75.894001,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9060436957",
+    "name": "Primary Health Center Kuruvattur",
+    "lat": 11.322644,
+    "lng": 75.848507,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9062792442",
+    "name": "Primary Health Center Peruvannamoozhi",
+    "lat": 11.590266,
+    "lng": 75.824973,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8323641122",
+    "name": "Primary Health Center Vazhaparamb",
+    "lat": 11.324037,
+    "lng": 75.906081,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9062881897",
+    "name": "Primary Health Center, Beypore",
+    "lat": 11.18364,
+    "lng": 75.805341,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9063564012",
+    "name": "Primary Health Center, Cheruvannur",
+    "lat": 11.195015,
+    "lng": 75.818738,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10213792269",
+    "name": "Primary Health Center, Elathur",
+    "lat": 11.325722,
+    "lng": 75.738235,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9948684189",
+    "name": "Primary Health Center, Kayanna",
+    "lat": 11.538503,
+    "lng": 75.806174,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9060670209",
+    "name": "Primary Health Center, Naripatta",
+    "lat": 11.712893,
+    "lng": 75.708914,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9063554078",
+    "name": "Primary Health Center, Thurayur",
+    "lat": 11.517412,
+    "lng": 75.666647,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10684657624",
+    "name": "Primary Health Center, Valayam",
+    "lat": 11.722096,
+    "lng": 75.668193,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10981075149",
+    "name": "Primary Health Centre",
+    "lat": 11.34982,
+    "lng": 75.759629,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_863550739",
+    "name": "Primary Health Centre",
+    "lat": 11.195426,
+    "lng": 75.818015,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_760993419",
+    "name": "Primary Health centre  24*7, Vazhayur",
+    "lat": 11.223206,
+    "lng": 75.901505,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801010952",
+    "name": "Primary Health Centre 24*7, Panangad",
+    "lat": 11.464881,
+    "lng": 75.836028,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800484751",
+    "name": "Primary Health Centre Chelembra",
+    "lat": 11.14834,
+    "lng": 75.876063,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_994996665",
+    "name": "Primary health centre cheruvannur",
+    "lat": 11.561046,
+    "lng": 75.693637,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_940688952",
+    "name": "Primary Health Centre Eramangalam",
+    "lat": 11.419268,
+    "lng": 75.797324,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_803028834",
+    "name": "primary health centre kannadippoyil",
+    "lat": 11.475397,
+    "lng": 75.844111,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9209749324",
+    "name": "Primary Health Centre Kannamangalam",
+    "lat": 11.094285,
+    "lng": 75.963993,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801553060",
+    "name": "Primary Health Centre Karasseri",
+    "lat": 11.318374,
+    "lng": 76.035773,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801543025",
+    "name": "Primary Health Centre Kodiyathur",
+    "lat": 11.282223,
+    "lng": 75.988396,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801435299",
+    "name": "Primary Health Centre Koothali",
+    "lat": 11.584672,
+    "lng": 75.764119,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_803185162",
+    "name": "primary health centre kuruvatti",
+    "lat": 11.492067,
+    "lng": 75.814068,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7496742014",
+    "name": "Primary health centre Panniyannur",
+    "lat": 11.743168,
+    "lng": 75.559834,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801519229",
+    "name": "Primary Health Centre Panniyannur",
+    "lat": 11.744199,
+    "lng": 75.559636,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801665757",
+    "name": "Primary Health Centre Peruvayal",
+    "lat": 11.264867,
+    "lng": 75.901959,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7487563259",
+    "name": "Primary Health Centre Pookottur",
+    "lat": 11.107231,
+    "lng": 76.054703,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642287",
+    "name": "Primary Health Centre Purameri",
+    "lat": 11.654666,
+    "lng": 75.697297,
+    "address": "Aroor",
+    "phone": ""
+  },
+  {
+    "id": "way_959081869",
+    "name": "Primary Health Centre Sugandhagiri",
+    "lat": 11.55066,
+    "lng": 76.002939,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642281",
+    "name": "Primary Health Centre Tuneri",
+    "lat": 11.70683,
+    "lng": 75.632309,
+    "address": "Tuneri",
+    "phone": ""
+  },
+  {
+    "id": "way_799300978",
+    "name": "Primary Health Centre Varadoor",
+    "lat": 11.714052,
+    "lng": 76.102323,
+    "address": "Varadoor, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801055688",
+    "name": "Primary Health Centre Vayalada",
+    "lat": 11.502359,
+    "lng": 75.892197,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799292382",
+    "name": "Primary Health Centre Vellamunda",
+    "lat": 11.704913,
+    "lng": 75.955932,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801444137",
+    "name": "Primary Health centre, Changaroth",
+    "lat": 11.606786,
+    "lng": 75.777837,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8865461117",
+    "name": "Primary Health Centre, Chengottukavu",
+    "lat": 11.423076,
+    "lng": 75.721367,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7498943632",
+    "name": "Primary Health Centre, Cheruvannur Nallalam",
+    "lat": 11.207448,
+    "lng": 75.818905,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_658627385",
+    "name": "Primary Health Centre, Kallanode",
+    "lat": 11.532159,
+    "lng": 75.879095,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_998733596",
+    "name": "Primary Health Centre, Kannamangalam",
+    "lat": 11.094298,
+    "lng": 75.963967,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799303359",
+    "name": "Primary Health Centre, Kappukunnu",
+    "lat": 11.675163,
+    "lng": 75.973387,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9905315388",
+    "name": "Primary Health Centre, Karassery",
+    "lat": 11.318434,
+    "lng": 76.035789,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10683368735",
+    "name": "Primary Health Centre, Kayakodi",
+    "lat": 11.672799,
+    "lng": 75.746565,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6726383726",
+    "name": "Primary Health Centre, Kodencherry",
+    "lat": 11.435004,
+    "lng": 76.007611,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800012854",
+    "name": "Primary Health Centre, Kodiyeri",
+    "lat": 11.745896,
+    "lng": 75.530792,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7498975791",
+    "name": "Primary Health Centre, Kundayithod",
+    "lat": 11.194565,
+    "lng": 75.818674,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801535880",
+    "name": "Primary Health Centre, Kunduthode",
+    "lat": 11.672792,
+    "lng": 75.814391,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800632889",
+    "name": "Primary Health Centre, Muthuvalloor",
+    "lat": 11.189325,
+    "lng": 75.976405,
+    "address": "Kekkepuram - Vallikkattukundil, Mundakkulam",
+    "phone": ""
+  },
+  {
+    "id": "way_800626442",
+    "name": "Primary Health Centre, Naduvannur, Kozhikode",
+    "lat": 11.486257,
+    "lng": 75.773485,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_998747399",
+    "name": "Primary Health Centre, Pallikkal",
+    "lat": 11.135978,
+    "lng": 75.925378,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9065247666",
+    "name": "Primary health centre, Peringalam",
+    "lat": 11.719264,
+    "lng": 75.586213,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_998727818",
+    "name": "Primary Health Centre, Pookottur",
+    "lat": 11.107384,
+    "lng": 76.054795,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801540392",
+    "name": "Primary Health Centre, Thiruvambady",
+    "lat": 11.351545,
+    "lng": 76.005509,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9910840361",
+    "name": "Primary Health Centre, Thurayur",
+    "lat": 11.526578,
+    "lng": 75.654436,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800036662",
+    "name": "Primary Health Centre, Trippangottoor",
+    "lat": 11.741261,
+    "lng": 75.61758,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799724922",
+    "name": "Primary Health Centre,Trippanachi",
+    "lat": 11.162311,
+    "lng": 76.052073,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9281849077",
+    "name": "Primary Health Sub Center",
+    "lat": 11.477408,
+    "lng": 75.70486,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8780503956",
+    "name": "Private homeopathy centre",
+    "lat": 11.242574,
+    "lng": 75.924563,
+    "address": "oorkadav",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464364",
+    "name": "Promise Dental Care",
+    "lat": 11.308734,
+    "lng": 75.910742,
+    "address": "Palattukunnu Road, Pulikkuzhi Colony, Chathamangalam",
+    "phone": ""
+  },
+  {
+    "id": "node_3876787897",
+    "name": "Public Health Center Panoor",
+    "lat": 11.758741,
+    "lng": 75.577665,
+    "address": "Panoor",
+    "phone": ""
+  },
+  {
+    "id": "way_880554256",
+    "name": "Public Health Centre , Velam",
+    "lat": 11.627947,
+    "lng": 75.722232,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_5275245883",
+    "name": "Public health subcentre",
+    "lat": 11.742587,
+    "lng": 76.120193,
+    "address": "Nadavayal-Nekkuppa, Nadavayal",
+    "phone": ""
+  },
+  {
+    "id": "way_484318948",
+    "name": "Puducherry State Government General Hospital Mahe",
+    "lat": 11.699547,
+    "lng": 75.536679,
+    "address": "Hospital Road, Kozhikode",
+    "phone": "4902332225"
+  },
+  {
+    "id": "node_7723464361",
+    "name": "Punarjani Ayurveda Hospital",
+    "lat": 11.443093,
+    "lng": 75.83549,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642330",
+    "name": "Purakkattiri Ayurveda Hospital",
+    "lat": 11.344016,
+    "lng": 75.759081,
+    "address": "Purakkattiri",
+    "phone": ""
+  },
+  {
+    "id": "way_799298955",
+    "name": "puthalath eye hospital",
+    "lat": 11.252617,
+    "lng": 75.797049,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8769384717",
+    "name": "PVS Sunrise Hospital, Palayam",
+    "lat": 11.243627,
+    "lng": 75.782434,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6952072886",
+    "name": "R.M. Hospital",
+    "lat": 11.176742,
+    "lng": 75.80703,
+    "address": "Beypore",
+    "phone": ""
+  },
+  {
+    "id": "way_802118941",
+    "name": "Rajeev Gandhi co-operative hospital",
+    "lat": 11.507738,
+    "lng": 75.624598,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6721679450",
+    "name": "Rajendra Hospital",
+    "lat": 11.26539,
+    "lng": 75.780425,
+    "address": "Near Christian College, Balan K Nair Road, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642319",
+    "name": "Rashida Hospital",
+    "lat": 11.723226,
+    "lng": 75.700006,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800807151",
+    "name": "red crescent hospital",
+    "lat": 11.182486,
+    "lng": 75.848173,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_14359721178",
+    "name": "Red Crescent Hospital",
+    "lat": 11.182525,
+    "lng": 75.848307,
+    "address": "Ramanattukara, kozhikode",
+    "phone": "04953521950"
+  },
+  {
+    "id": "node_7723464359",
+    "name": "Red Crescent Hospital, Chungam Hospital",
+    "lat": 11.422294,
+    "lng": 75.936625,
+    "address": "Chungam, Thamarassery",
+    "phone": ""
+  },
+  {
+    "id": "way_805121631",
+    "name": "Relief Clinic",
+    "lat": 11.53126,
+    "lng": 75.710416,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_801847094",
+    "name": "Relief hospital",
+    "lat": 11.143412,
+    "lng": 75.965787,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464353",
+    "name": "Relief Hospital",
+    "lat": 11.269602,
+    "lng": 75.987077,
+    "address": "Chullikaparamba",
+    "phone": ""
+  },
+  {
+    "id": "node_5004816446",
+    "name": "Relief Hospital and Trauma Centre",
+    "lat": 11.143359,
+    "lng": 75.965705,
+    "address": "Areekat House, Kuruppath,Kondatty,By Pass Road",
+    "phone": "+91-4832712078"
+  },
+  {
+    "id": "node_5004827126",
+    "name": "Relief Hospital And Trauma Centre (Joint Replacement Centre) Bypass Road Kondotty",
+    "lat": 11.143187,
+    "lng": 75.966018,
+    "address": "Kozhikkode - Palakkad Road, Kozhikode",
+    "phone": "+91-483271208"
+  },
+  {
+    "id": "node_7500080442",
+    "name": "Relief hospital and traumacare",
+    "lat": 11.143364,
+    "lng": 75.965702,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_299866637",
+    "name": "Rivershore Hospital",
+    "lat": 11.434552,
+    "lng": 75.903763,
+    "address": "Quilandy - Thamarassery - Edavanna Road, Poonoor",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464309",
+    "name": "Royal Hospital",
+    "lat": 11.443026,
+    "lng": 75.876999,
+    "address": "Ekarool - Iyyad Road, Ekarool",
+    "phone": ""
+  },
+  {
+    "id": "way_786588969",
+    "name": "Sahakara",
+    "lat": 11.651783,
+    "lng": 75.600119,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6950565347",
+    "name": "Sakalya Ayurveda Hospital",
+    "lat": 11.284871,
+    "lng": 75.771348,
+    "address": "Kallai Heights,Kallai",
+    "phone": ""
+  },
+  {
+    "id": "node_1850147401",
+    "name": "Santhi Hospital",
+    "lat": 11.362756,
+    "lng": 75.965134,
+    "address": "Omassery, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_7389115156",
+    "name": "Santhi Hospital",
+    "lat": 11.362637,
+    "lng": 75.964657,
+    "address": "Omassery, Omassery",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963260",
+    "name": "Santhi Hospital",
+    "lat": 11.679649,
+    "lng": 75.975642,
+    "address": "Padinjarathara",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963266",
+    "name": "Santhigiri Ayurveda & Siddha Hospital",
+    "lat": 11.597332,
+    "lng": 76.079172,
+    "address": "Madiyur, Kalpetta",
+    "phone": ""
+  },
+  {
+    "id": "way_827554999",
+    "name": "Santhigiri Ayurveda & Siddha Hospital",
+    "lat": 11.59738,
+    "lng": 76.079115,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799015600",
+    "name": "santhigiri Ayurveda and siddha hospital",
+    "lat": 11.269113,
+    "lng": 75.777981,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_760609579",
+    "name": "Santhosh Ayurveda Speciality Hospital",
+    "lat": 11.111315,
+    "lng": 75.836068,
+    "address": "Chamravattam - Tirur - Kozhikkode Road, Parappanangadi",
+    "phone": ""
+  },
+  {
+    "id": "node_10107015092",
+    "name": "Sarkar Homio Hospital",
+    "lat": 11.657595,
+    "lng": 75.658681,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_1725074782",
+    "name": "Savitridevi Saboo Memorial Cancer Research Institute and Hospital",
+    "lat": 11.272683,
+    "lng": 75.836344,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8018349822",
+    "name": "SC Chempakapetta",
+    "lat": 11.716668,
+    "lng": 76.121234,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8018297440",
+    "name": "SC Thazhamunda",
+    "lat": 11.706229,
+    "lng": 76.139596,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7525170693",
+    "name": "Sesix Hospital, Vidyanagar Masjid Al-Rahman",
+    "lat": 11.11662,
+    "lng": 75.951744,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6965686411",
+    "name": "Shiba Surgery and Urology Center",
+    "lat": 11.266982,
+    "lng": 75.778536,
+    "address": "5/1509 A7, Wayanad Road, Near Malayala Manorama",
+    "phone": ""
+  },
+  {
+    "id": "node_7123824008",
+    "name": "Shifa Acupuncture",
+    "lat": 11.120529,
+    "lng": 76.120436,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8741324896",
+    "name": "Shifa dental hospital,Mukkam",
+    "lat": 11.322342,
+    "lng": 75.995309,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464303",
+    "name": "Shifa Hospital",
+    "lat": 11.159205,
+    "lng": 75.849192,
+    "address": "Kadalundi Road, Feroke",
+    "phone": ""
+  },
+  {
+    "id": "node_9171331838",
+    "name": "shifa speciality clinic",
+    "lat": 11.150939,
+    "lng": 75.813295,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10108674165",
+    "name": "Sidra Hospital",
+    "lat": 11.62619,
+    "lng": 75.673671,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_798739764",
+    "name": "Simons Eye Hospital Perambra",
+    "lat": 11.551404,
+    "lng": 75.764131,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10725410583",
+    "name": "Sitharam Ayurvedha Speciality Hospital",
+    "lat": 11.238009,
+    "lng": 75.800552,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464314",
+    "name": "SJ Herbolife Ayurveda Siddha Hospital",
+    "lat": 11.175574,
+    "lng": 75.875146,
+    "address": "Pulinchod, Ramanattukara",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642313",
+    "name": "Smart Hospital & Research Centre",
+    "lat": 11.44562,
+    "lng": 75.797738,
+    "address": "Koyilandy - Thamarassery Road, Kokkallur",
+    "phone": ""
+  },
+  {
+    "id": "way_1085552516",
+    "name": "Sneha palliative care",
+    "lat": 11.690916,
+    "lng": 76.083346,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_5274891888",
+    "name": "social health center",
+    "lat": 11.738088,
+    "lng": 76.070615,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963290",
+    "name": "Soorya hospital",
+    "lat": 11.733043,
+    "lng": 75.983418,
+    "address": "Tharuvana",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464322",
+    "name": "Soukhya Ayurveda Hospital",
+    "lat": 11.454036,
+    "lng": 75.888266,
+    "address": "Kakkayam Road, Rajagiri, Unnikulam",
+    "phone": ""
+  },
+  {
+    "id": "way_803414073",
+    "name": "Sree Subhramanya Ayurvedic Hospital",
+    "lat": 11.294083,
+    "lng": 75.79037,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6953573497",
+    "name": "Sreedhar's Dia Care",
+    "lat": 11.276682,
+    "lng": 75.769908,
+    "address": "B.G. Road, Chakkorathukulam, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963272",
+    "name": "st sholastica hospital",
+    "lat": 11.738933,
+    "lng": 75.904838,
+    "address": "Makkiyad, Vellamunda, Cherukattoor",
+    "phone": ""
+  },
+  {
+    "id": "relation_11317341",
+    "name": "st sholastica hospital",
+    "lat": 11.738594,
+    "lng": 75.904938,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10038859449",
+    "name": "Sub Center",
+    "lat": 11.442055,
+    "lng": 75.912309,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_963941293",
+    "name": "Sub Center , Karinkutty",
+    "lat": 11.659677,
+    "lng": 76.06168,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9081401980",
+    "name": "SUB CENTER PHC",
+    "lat": 11.085247,
+    "lng": 75.966706,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_995800480",
+    "name": "Sub Center, Chundakkara",
+    "lat": 11.681706,
+    "lng": 76.065365,
+    "address": "Mechana",
+    "phone": ""
+  },
+  {
+    "id": "way_863550730",
+    "name": "Sub Centre",
+    "lat": 11.177775,
+    "lng": 75.807446,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_863550731",
+    "name": "Sub Centre",
+    "lat": 11.182223,
+    "lng": 75.81238,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_863550735",
+    "name": "Sub Centre",
+    "lat": 11.196892,
+    "lng": 75.803576,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_863550737",
+    "name": "Sub Centre",
+    "lat": 11.217198,
+    "lng": 75.812723,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_863550741",
+    "name": "Sub Centre",
+    "lat": 11.199106,
+    "lng": 75.82062,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_934407017",
+    "name": "Sub Centre, kumbalad",
+    "lat": 11.677429,
+    "lng": 76.09989,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_934414248",
+    "name": "Sub Centre, Panangandi",
+    "lat": 11.670894,
+    "lng": 76.121704,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_934419495",
+    "name": "Sub Centre, Pariyaram",
+    "lat": 11.648586,
+    "lng": 76.100866,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_859161613",
+    "name": "Sub helth center",
+    "lat": 11.637042,
+    "lng": 76.006562,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1085335079",
+    "name": "Subcenter,Arimula",
+    "lat": 11.689652,
+    "lng": 76.127751,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1083550599",
+    "name": "Subcenter,Pallimukku",
+    "lat": 11.68273,
+    "lng": 76.078531,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10109882012",
+    "name": "Subcentre Kalleri",
+    "lat": 11.644439,
+    "lng": 75.639207,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10109372585",
+    "name": "Subcentre Puthyottuvayal",
+    "lat": 11.618141,
+    "lng": 75.686225,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_1085548107",
+    "name": "Subcentre, Koodothummal",
+    "lat": 11.72256,
+    "lng": 76.09179,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_742441749",
+    "name": "Sukrutham",
+    "lat": 11.235346,
+    "lng": 75.807432,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6950775508",
+    "name": "Sukrutham Ayurveda Chikitsalayam",
+    "lat": 11.235371,
+    "lng": 75.80746,
+    "address": "Palace Road, Mankavu",
+    "phone": ""
+  },
+  {
+    "id": "way_801984153",
+    "name": "Super Speciality Block",
+    "lat": 11.274552,
+    "lng": 75.838765,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7725963261",
+    "name": "Swami Vivekananda Medical Mission Hospital",
+    "lat": 11.637165,
+    "lng": 76.110653,
+    "address": "Vivekananda Nagar Muttil, North, Kalpetta",
+    "phone": ""
+  },
+  {
+    "id": "way_934316104",
+    "name": "Swami Vivekananda Medical Mission Hospital, Ambukuthi",
+    "lat": 11.637489,
+    "lng": 76.110681,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464321",
+    "name": "Swastha Ayur Hospital",
+    "lat": 11.30406,
+    "lng": 75.875429,
+    "address": "Kunnamangalam",
+    "phone": ""
+  },
+  {
+    "id": "node_5276849449",
+    "name": "TALUK HEAD QUARTERS HOSPITAL VYTHIRI",
+    "lat": 11.551024,
+    "lng": 76.04059,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_882039409",
+    "name": "Taluk Head quarters Hospital, Kondotty",
+    "lat": 11.151681,
+    "lng": 75.96276,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_430784153",
+    "name": "Taluk Hospital Perambra",
+    "lat": 11.569115,
+    "lng": 75.755054,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_905020798",
+    "name": "Taluk Hospital Perambra",
+    "lat": 11.569155,
+    "lng": 75.75538,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_798912369",
+    "name": "Taluk Hospital, Areekode",
+    "lat": 11.233942,
+    "lng": 76.049836,
+    "address": "Areecode",
+    "phone": ""
+  },
+  {
+    "id": "way_799024943",
+    "name": "Taluk Hospital, Panoor",
+    "lat": 11.758573,
+    "lng": 75.577636,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7492419036",
+    "name": "Tertiary Cancer Care Center",
+    "lat": 11.277628,
+    "lng": 75.841905,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_10981075151",
+    "name": "Thalakulathur Government Homoeo Dispensary",
+    "lat": 11.352835,
+    "lng": 75.758984,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799032442",
+    "name": "Thaluk Headquarters Hospital Thamarassery",
+    "lat": 11.412504,
+    "lng": 75.937233,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_5471953221",
+    "name": "Thaluk hospital Balussery",
+    "lat": 11.445133,
+    "lng": 75.836172,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_719592411",
+    "name": "Thaluk Hospital Kuttiady",
+    "lat": 11.654965,
+    "lng": 75.74972,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9379433169",
+    "name": "Therattammal Paliative Care Clinic",
+    "lat": 11.247811,
+    "lng": 76.04987,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642332",
+    "name": "Thulasi Ayurveda Hospital",
+    "lat": 11.443358,
+    "lng": 75.694802,
+    "address": "Railway Station Road, Koyilandy",
+    "phone": ""
+  },
+  {
+    "id": "node_10113645080",
+    "name": "TK Hospital",
+    "lat": 11.362501,
+    "lng": 76.009827,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_2749985219",
+    "name": "TMH",
+    "lat": 11.138785,
+    "lng": 75.837502,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8326916856",
+    "name": "TreeG eye Care Hospital, Manjeri",
+    "lat": 11.115702,
+    "lng": 76.119457,
+    "address": "Kozhikode",
+    "phone": "+91-483 276 5182"
+  },
+  {
+    "id": "way_377444006",
+    "name": "TreeG Eye Care Hospital, Manjeri",
+    "lat": 11.11557,
+    "lng": 76.119332,
+    "address": "Opposite Dist Hospital, Court Road",
+    "phone": ""
+  },
+  {
+    "id": "node_7528708427",
+    "name": "Tribal Medical Unit, Vythiri",
+    "lat": 11.548624,
+    "lng": 76.038475,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642285",
+    "name": "Unicure Unani Hospital",
+    "lat": 11.658593,
+    "lng": 75.753116,
+    "address": "Ancham Peedika - Kolathuvayal Road, Kuttiady",
+    "phone": ""
+  },
+  {
+    "id": "node_9494951729",
+    "name": "unity hospital",
+    "lat": 11.407749,
+    "lng": 75.934233,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_804790760",
+    "name": "UNITY HOSPITAL",
+    "lat": 11.407731,
+    "lng": 75.934265,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6275884713",
+    "name": "University Health Center",
+    "lat": 11.134862,
+    "lng": 75.893462,
+    "address": "Calicut University Road, Calicut",
+    "phone": ""
+  },
+  {
+    "id": "node_7724535577",
+    "name": "Uranus Kerala Unani Hospital",
+    "lat": 11.122272,
+    "lng": 76.125948,
+    "address": "Hardn Soft Annex, Opposite KMH Hospital, Manjeri",
+    "phone": ""
+  },
+  {
+    "id": "node_10723030853",
+    "name": "Urban Health Center, West Hill",
+    "lat": 11.285652,
+    "lng": 75.769644,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9262909081",
+    "name": "Urban Primary Health Centre, Chelavoor",
+    "lat": 11.29574,
+    "lng": 75.846021,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9262980393",
+    "name": "Urban Primary Health Centre, Kallunira",
+    "lat": 11.608507,
+    "lng": 75.591755,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464325",
+    "name": "Urban Primary Health Centre, Kannadikkal",
+    "lat": 11.306679,
+    "lng": 75.80666,
+    "address": "Puliyanvayal, Kannadikkal",
+    "phone": ""
+  },
+  {
+    "id": "node_7469342604",
+    "name": "Urban Primary Health Centre, Kannancheri",
+    "lat": 11.221616,
+    "lng": 75.796589,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9262976186",
+    "name": "Urban Primary Health Centre, Kinassery",
+    "lat": 11.231167,
+    "lng": 75.816366,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9454713665",
+    "name": "Urban Primary Health Centre, Naderi",
+    "lat": 11.456,
+    "lng": 75.708596,
+    "address": "Naderi, Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9263006599",
+    "name": "Urban Primary Health Centre, Payyanakkal",
+    "lat": 11.225677,
+    "lng": 75.781328,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_803380124",
+    "name": "Urban Primary Health Centre, Ponnamkode",
+    "lat": 11.257088,
+    "lng": 75.833149,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9430120562",
+    "name": "Urban Primary Health Centre, Vattekode",
+    "lat": 11.102332,
+    "lng": 76.139226,
+    "address": "Vattekode, Malappuram",
+    "phone": ""
+  },
+  {
+    "id": "node_9263018963",
+    "name": "Urban Primary Health Centre, Veliyancheripadam",
+    "lat": 11.246182,
+    "lng": 75.79389,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464345",
+    "name": "V Trust Eye Hospital",
+    "lat": 11.447299,
+    "lng": 75.827691,
+    "address": "Balussery",
+    "phone": ""
+  },
+  {
+    "id": "node_6749665662",
+    "name": "V V Hospital, Thamarassery",
+    "lat": 11.4082,
+    "lng": 75.934459,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_14437533254",
+    "name": "Varna Home Nursing",
+    "lat": 11.259518,
+    "lng": 75.791092,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_3763514707",
+    "name": "Vasan Eye Care Hospital",
+    "lat": 11.257727,
+    "lng": 75.791564,
+    "address": "825-C, By Pass Road, Arayadathupalam Junction",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464378",
+    "name": "Vazhaparamba Hospital",
+    "lat": 11.323638,
+    "lng": 75.90663,
+    "address": "Poyyayil - Theekkuni Road",
+    "phone": ""
+  },
+  {
+    "id": "node_8407781158",
+    "name": "veterinary hospital",
+    "lat": 11.135307,
+    "lng": 75.826979,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9484331088",
+    "name": "Vetinary dispensary,Pannikod",
+    "lat": 11.270615,
+    "lng": 76.008429,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9484030717",
+    "name": "Vetinary sub centre ,Alungal",
+    "lat": 11.272915,
+    "lng": 75.986151,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_6908032055",
+    "name": "VIMS Hospital",
+    "lat": 11.690819,
+    "lng": 75.665167,
+    "address": "Kallachi",
+    "phone": ""
+  },
+  {
+    "id": "node_10286955561",
+    "name": "Vimukthi De-Addiction Centre, Kozhikode",
+    "lat": 11.257209,
+    "lng": 75.772316,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464343",
+    "name": "Viveka Hospital",
+    "lat": 11.26035,
+    "lng": 75.778258,
+    "address": "YMCA Cross Road, Junction",
+    "phone": ""
+  },
+  {
+    "id": "node_10287039855",
+    "name": "VPS Lakeshore Medical Centre",
+    "lat": 11.258267,
+    "lng": 75.775556,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_545998909",
+    "name": "Vythiri Taluk Head Quarters Hospital",
+    "lat": 11.551339,
+    "lng": 76.04071,
+    "address": "Vythiri",
+    "phone": ""
+  },
+  {
+    "id": "node_10124736354",
+    "name": "Welcare Hospital",
+    "lat": 11.47047,
+    "lng": 75.968482,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_799047296",
+    "name": "western hospital and nursing home",
+    "lat": 11.258974,
+    "lng": 75.78122,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_14437530078",
+    "name": "White Lab",
+    "lat": 11.258804,
+    "lng": 75.791384,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_9000365107",
+    "name": "WIMS Urban Health Center Kalpetta",
+    "lat": 11.609947,
+    "lng": 76.082498,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_8881647552",
+    "name": "Women and Child Hospital Kottaparmbu",
+    "lat": 11.250928,
+    "lng": 75.783619,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "way_800616375",
+    "name": "Women and Children Hospital, Kozhikode",
+    "lat": 11.250626,
+    "lng": 75.782924,
+    "address": "Kozhikode",
+    "phone": ""
+  },
+  {
+    "id": "node_7723464344",
+    "name": "Yesu Bhavan Thamarassery",
+    "lat": 11.435552,
+    "lng": 75.950682,
+    "address": "Raroth",
+    "phone": ""
+  },
+  {
+    "id": "node_7720642324",
+    "name": "Yourcare Hospital",
+    "lat": 11.663692,
+    "lng": 75.624494,
+    "address": "Muthuvadathoor - Thalayi Road, Edacheri, Purameri",
+    "phone": ""
+  }
+]

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard • Smart Ambulance Alert System</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/dashboards.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-wrap">
+        <div class="navbar-inner">
+          <a href="index.html" class="brand">
+            <span class="brand-icon" aria-hidden="true">+</span>
+            <span>
+              Smart Ambulance Alert
+              <span class="brand-subtitle">Admin Command Center</span>
+            </span>
+          </a>
+          <button
+            type="button"
+            id="navToggle"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="navLinks"
+            aria-label="Toggle navigation"
+          >
+            Menu
+          </button>
+        </div>
+
+        <nav id="navLinks" class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="ambulance.html" class="nav-link">Ambulance</a>
+          <a href="driver.html" class="nav-link">Public Driver</a>
+          <a href="admin.html" class="nav-link is-active">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Admin Emergency Monitor</h1>
+            <p class="page-subtitle">
+              Kozhikode District, Kerala • Live emergency status, ambulance
+              locations, and OpenStreetMap hospital network.
+            </p>
+          </div>
+          <span class="badge badge-info">
+            Kozhikode District • Live Firebase RTDB
+          </span>
+        </div>
+
+        <div id="adminFeedback" class="alert alert-info hidden" style="margin-bottom: 1.5rem;">
+          <span id="adminFeedbackText"></span>
+        </div>
+
+        <!-- Status KPIs -->
+        <section class="kpi-grid" aria-label="Emergency status summary">
+          <div class="kpi-card">
+            <div class="kpi-label">Active Emergencies</div>
+            <div id="kpiActiveEmergencies" class="kpi-value kpi-value-red">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Tracked Units</div>
+            <div id="kpiTotalUnits" class="kpi-value">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">System Status</div>
+            <div id="kpiSystemStatus" class="kpi-value" style="font-size: 1.15rem;">
+              Connecting to Firebase...
+            </div>
+          </div>
+        </section>
+
+        <!-- Map & Trip Table -->
+        <div class="dashboard-grid">
+          <section class="card">
+            <div class="card-header">
+              <h2 class="card-title">Ambulance &amp; Route Map (Kozhikode)</h2>
+              <div class="toolbar-actions">
+                <span id="selectedUnitLabel" class="text-xs text-muted">
+                  Kozhikode District Overview
+                </span>
+                <button type="button" id="centerAmbulanceBtn" class="btn btn-outline text-xs" disabled>
+                  Center on Ambulance
+                </button>
+                <button type="button" id="fitRouteBtn" class="btn btn-outline text-xs" disabled>
+                  Fit Full Route
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div id="adminMap" class="map-container map-container-sm"></div>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-header">
+              <h2 class="card-title">Emergency Unit Status</h2>
+              <span class="badge badge-info">Firebase RTDB</span>
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Unit</th>
+                    <th>Status</th>
+                    <th>Destination Hospital</th>
+                    <th>Location (Area / Road)</th>
+                    <th>Last Updated</th>
+                    <th>Map</th>
+                  </tr>
+                </thead>
+                <tbody id="tripsTableBody">
+                  <!-- Populated by js/pages/admin.js -->
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>Smart Ambulance Alert System • Admin Dashboard</span>
+        <span>Frontend Structure (Firebase Integration Pending)</span>
+      </div>
+    </footer>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      crossorigin=""
+    ></script>
+    <script type="module" src="js/pages/admin.js"></script>
+  </body>
+</html>

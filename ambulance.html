@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ambulance Dashboard • Smart Ambulance Alert System</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/dashboards.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-wrap">
+        <div class="navbar-inner">
+          <a href="index.html" class="brand">
+            <span class="brand-icon" aria-hidden="true">+</span>
+            <span>
+              Smart Ambulance Alert
+              <span class="brand-subtitle">Ambulance Unit Interface</span>
+            </span>
+          </a>
+          <button
+            type="button"
+            id="navToggle"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="navLinks"
+            aria-label="Toggle navigation"
+          >
+            Menu
+          </button>
+        </div>
+
+        <nav id="navLinks" class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="ambulance.html" class="nav-link is-active">Ambulance</a>
+          <a href="driver.html" class="nav-link">Public Driver</a>
+          <a href="admin.html" class="nav-link">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="container">
+        <!-- Login Interface (Firebase Authentication) -->
+        <section id="authSection" class="auth-wrapper">
+          <div class="card">
+            <div class="auth-header-accent">
+              <span class="badge badge-emergency">Ambulance Operator</span>
+              <h1 style="font-size: 1.35rem; margin-top: 0.5rem;">Ambulance Login</h1>
+              <p class="text-sm" style="color: var(--color-slate-300); margin-top: 0.25rem;">
+                Sign in with your Firebase operator account to access the dashboard.
+              </p>
+            </div>
+            <div class="card-body">
+              <div
+                id="loginError"
+                class="alert alert-warning hidden"
+                role="alert"
+                style="margin-bottom: 1rem;"
+              >
+                <span id="loginErrorText"></span>
+              </div>
+              <form id="loginForm" novalidate>
+                <div class="form-group">
+                  <label class="form-label" for="ambulanceEmail">Operator Email</label>
+                  <input
+                    id="ambulanceEmail"
+                    type="email"
+                    class="form-input"
+                    placeholder="operator@ems-unit.org"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ambulancePassword">Password</label>
+                  <input
+                    id="ambulancePassword"
+                    type="password"
+                    class="form-input"
+                    placeholder="••••••••"
+                    autocomplete="current-password"
+                    minlength="6"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ambulanceUnitId">Ambulance Unit ID</label>
+                  <input
+                    id="ambulanceUnitId"
+                    type="text"
+                    class="form-input"
+                    value="AMB-01"
+                    required
+                  />
+                </div>
+                <button
+                  type="submit"
+                  id="loginSubmitBtn"
+                  class="btn btn-danger btn-lg btn-block"
+                >
+                  Sign In to Ambulance Dashboard
+                </button>
+              </form>
+              <div class="auth-note">
+                <strong>Authorized Access Only:</strong> Protected by Firebase
+                Email/Password Authentication.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Ambulance Dashboard -->
+        <section id="dashboardSection" class="hidden">
+          <div class="page-header">
+            <div>
+              <h1 class="page-title">Ambulance Control Dashboard</h1>
+              <p class="page-subtitle">
+                Signed in as <strong id="loggedInEmail">—</strong> • Continuous GPS
+                broadcasting console
+              </p>
+            </div>
+            <div class="toolbar-actions">
+              <span id="emergencyStatusBadge" class="badge badge-standby">
+                <span class="badge-dot"></span> Standby
+              </span>
+              <button type="button" id="logoutBtn" class="btn btn-outline">
+                Sign Out
+              </button>
+            </div>
+          </div>
+
+          <div id="gpsFeedback" class="alert alert-info hidden" style="margin-bottom: 1.5rem;">
+            <span id="gpsFeedbackText"></span>
+          </div>
+
+          <div class="dashboard-grid dashboard-grid-2col">
+            <!-- Controls & GPS Readout -->
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Emergency &amp; GPS Controls</h2>
+                <span class="badge badge-info">Real Device GPS</span>
+              </div>
+              <div class="card-body">
+                <div class="emergency-controls">
+                  <button
+                    type="button"
+                    id="startEmergencyBtn"
+                    class="btn btn-danger btn-lg"
+                  >
+                    Start Emergency
+                  </button>
+                  <button
+                    type="button"
+                    id="stopEmergencyBtn"
+                    class="btn btn-primary btn-lg"
+                    disabled
+                  >
+                    Stop Emergency
+                  </button>
+                </div>
+
+                <div class="gps-grid" style="grid-template-columns: 1fr;">
+                  <div class="gps-tile">
+                    <div class="gps-tile-label">Current Ambulance Location</div>
+                    <div id="ambulanceLocationText" class="font-bold" style="margin-top: 0.25rem;">
+                      Start Emergency to detect your area
+                    </div>
+                  </div>
+                  <div class="gps-tile">
+                    <div class="gps-tile-label">Last Updated</div>
+                    <div id="gpsUpdated" class="gps-tile-value">—</div>
+                  </div>
+                </div>
+
+                <div class="form-group" style="margin-top: 1rem;">
+                  <label class="form-label" for="hospitalSearchInput">
+                    Search Destination Hospital (Kozhikode)
+                  </label>
+                  <input
+                    id="hospitalSearchInput"
+                    type="search"
+                    class="form-input"
+                    placeholder="Type hospital name (e.g. Medical College, MIMS, Beach)..."
+                    style="margin-bottom: 0.5rem;"
+                  />
+                  <select id="hospitalSelect" class="form-input" aria-label="Select destination hospital">
+                    <option value="">Loading Kozhikode hospitals...</option>
+                  </select>
+                  <div
+                    style="display: flex; justify-content: space-between; align-items: center; margin-top: 0.25rem; gap: 0.5rem;"
+                  >
+                    <span id="hospitalLoadStatus" class="text-xs text-muted">
+                      Source: OpenStreetMap
+                    </span>
+                    <button
+                      type="button"
+                      id="retryHospitalsBtn"
+                      class="btn btn-outline text-xs hidden"
+                      style="padding: 0.25rem 0.6rem;"
+                    >
+                      Retry
+                    </button>
+                  </div>
+                </div>
+
+                <div id="routeInfoBox" class="gps-tile hidden" style="margin-bottom: 1rem;">
+                  <div class="gps-tile-label">Selected Destination &amp; Route</div>
+                  <div id="routeHospitalName" class="font-bold" style="margin-top: 0.25rem;">—</div>
+                  <div id="routeStats" class="text-sm text-muted" style="margin-top: 0.25rem;">
+                    Start Emergency to calculate the road route.
+                  </div>
+                  <p class="text-xs text-muted" style="margin-top: 0.35rem;">
+                    Informational road route via OSRM. Not guaranteed to be the fastest route;
+                    follow all traffic laws.
+                  </p>
+                </div>
+
+                <p class="text-xs text-muted">
+                  Select a destination hospital and click <strong>Start Emergency</strong> to
+                  share your live location and route.
+                </p>
+              </div>
+            </div>
+
+            <!-- Live Map -->
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Live Route Map (Kozhikode)</h2>
+                <div class="toolbar-actions">
+                  <button type="button" id="centerAmbulanceBtn" class="btn btn-outline text-xs" disabled>
+                    Center on Ambulance
+                  </button>
+                  <button type="button" id="fitRouteBtn" class="btn btn-outline text-xs" disabled>
+                    Fit Full Route
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <div id="ambulanceMap" class="map-container"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>Smart Ambulance Alert System • Ambulance Dashboard</span>
+        <span>Frontend Structure (Firebase Integration Pending)</span>
+      </div>
+    </footer>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      crossorigin=""
+    ></script>
+    <script type="module" src="js/pages/ambulance.js"></script>
+  </body>
+</html>
